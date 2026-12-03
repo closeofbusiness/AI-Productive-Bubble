@@ -1,0 +1,18 @@
+id,episode,period,bars,studied_in_depth,founded_new_business,what_was_founded,input,price_from,price_to,unit,price_years,price_span_years
+H06,Printing,1450s–70s; 1814–40s,1450-1479;1814-1849,yes,yes,Price lists; penny-paper advertisers,,,,,,
+H13,"Tulips, sheep, mulberry",1636–37; 1807–15; 1830s,1636-1638;1807-1815;1830-1839,yes,yes,Vermont dairy on old sheep pasture,,,,,,
+H01,Canals,1790s; 1820s–40s,1790-1799;1820-1849,yes,no,None: wrong network left over,Inland freight,1.46,0.38,shillings per ton-mile,road to canal,
+H02,UK railway mania,1844–47,1844-1847,yes,yes,London's long-distance milk trade,UK rail freight,0.15,0.10,shillings per ton-mile,1845–65,20
+H07,Telegraph,1846–70,1846-1870,yes,yes,Provincial papers on the press rate,US telegraph toll,1.09,0.30,USD average toll,1867–1900,33
+H03,US railroads,1850s–90s,1850-1899,yes,yes,Private refrigerator-car lines,US rail freight,1.93,0.81,US cents per ton-mile (gold),1867–96,29
+H12,Petroleum,1859–70s,1859-1879,yes,yes,"Paint solvents, wax, Vaseline",Crude oil,20,0.10,USD per barrel,1859–61,2
+H04,Steamships,1870–1913,1870-1913,yes,no,None: cheap ships for everyone,Tramp shipping freight,100,45,index (1869 = 100),1869–1908,39
+H05,Bicycles,1895–98,1895-1898,yes,yes,Indian motorcycles,,,,,,
+H11,Rubber,1909–10,1909-1910,yes,yes,Latex goods and foam,Plantation rubber,153,9,pence per lb,1910–21,11
+H08,Radio,1920s,1920-1929,yes,yes,Daytime soap operas,,,,,,
+H09,Electricity (Insull),1922–32,1922-1932,yes,no,None: only the shares fell,,,,,,
+H10,Fibre and telecoms,1996–2002,1996-2002,yes,yes,"YouTube, Netflix streaming",US internet transit,1200,25,USD per Mbps-month,1998–2007,9
+H15a,Shale gas and ethane,2008–20,2008-2020,no,yes,Ethane crackers; LNG exports,US ethane,0.97,0.09,USD per gallon,Oct 2011 – Mar 2020,8.4
+H15d,Crypto mining,2022,2022-2023,no,yes,AI hosting on powered sites,,,,,,
+H15c,Solar modules,2023–25,2023-2025,no,yes,Pakistani farm solar pumps,,,,,,
+H15b,Lithium-ion cells,2024,2024-2025,no,yes,Stationary storage,,,,,,

@@ -1,0 +1,161 @@
+id,chain,event_type,probability,reference_probability,resolves_by,status_16_nov_2026
+F1-01,K01,threshold,0.4,0.7,2028-12-31,live
+F1-02,K01,second unlock,0.12,0.2,2028-12-31,live
+F1-03,K01,other,0.1,0.15,2028-12-31,live
+F1-04,K01,beneficiary holds rent,0.82,0.75,2028-12-31,live
+F1-05,K01,AI saving reaches cut,0.12,0.15,2028-12-31,proposed for dropping
+F1-06,K02,threshold,0.1,0.14,2028-12-31,live
+F1-07,K02,second unlock,0.25,0.67,2028-12-31,live
+F1-08,K02,other,0.12,0.25,2028-09-30,live
+F1-09,K02,beneficiary holds rent,0.75,0.86,2028-09-30,live
+F1-10,K02,AI saving reaches cut,0.06,0.14,2028-12-31,proposed for dropping
+F1-11,K03,threshold,0.36,0.33,2028-12-31,live
+F1-12,K03,second unlock,0.16,0.67,2028-12-31,live
+F1-13,K03,named purchase,0.22,0.33,2028-12-31,live
+F1-14,K03,beneficiary holds rent,0.58,0.75,2028-12-31,live
+F1-15,K03,AI saving reaches cut,0.1,0.33,2028-12-31,proposed for dropping
+F1-16,K04,threshold,0.15,0.16,2028-12-31,live
+F1-17,K04,second unlock,0.08,0.036,2028-12-31,live
+F1-18,K04,named purchase,0.38,0.77,2027-12-31,live
+F1-19,K04,beneficiary holds rent,0.58,0.84,2028-04-30,live
+F1-20,K04,AI saving reaches cut,0.08,0.036,2028-12-31,proposed for dropping
+F1-21,K05,threshold,0.28,0.35,2028-12-31,to be restated before the lock
+F1-22,K05,second unlock,0.18,0.15,2028-12-31,live
+F1-23,K05,named purchase,0.16,0.12,2028-12-31,live
+F1-24,K05,beneficiary holds rent,0.14,0.2,2028-12-31,live
+F1-25,K05,beneficiary holds rent,0.55,0.6,2028-12-31,live
+F1-26,K05,AI saving reaches cut,0.28,0.35,2028-12-31,proposed for dropping
+F1-27,K06,threshold,0.12,0.2,2028-12-31,live
+F1-28,K06,second unlock,0.14,0.25,2028-12-31,live
+F1-29,K06,other,0.66,0.77,2028-12-31,live
+F1-30,K06,beneficiary holds rent,0.42,0.8,2028-12-31,live
+F1-31,K06,AI saving reaches cut,0.08,0.2,2028-12-31,proposed for dropping
+F1-32,K07,threshold,0.08,0.33,2028-12-31,to be restated before the lock
+F1-33,K07,second unlock,0.1,0.03,2028-12-31,to be restated before the lock
+F1-34,K07,named purchase,0.08,0.67,2028-12-31,to be restated before the lock
+F1-35,K07,beneficiary holds rent,0.07,0.8,2028-12-31,to be restated before the lock
+F1-36,K07,AI saving reaches cut,0.08,0.03,2028-12-31,to be restated before the lock
+F1-37,K08,threshold,0.8,0.75,2028-12-31,live
+F1-38,K08,other,0.08,0.1,2028-12-31,live
+F1-39,K08,named purchase,0.22,0.23,2028-12-31,live
+F1-40,K08,beneficiary holds rent,0.12,0.08,2028-12-31,live
+F1-41,K08,AI saving reaches cut,0.06,0.08,2028-12-31,proposed for dropping
+F1-42,K09,threshold,0.16,0.2,2028-12-31,live
+F1-43,K09,second unlock,0.1,0.23,2028-12-31,live
+F1-44,K09,second unlock,0.08,0.4,2028-12-31,live
+F1-45,K09,beneficiary holds rent,0.82,0.77,2028-12-31,live
+F1-46,K09,AI saving reaches cut,0.12,0.2,2028-12-31,proposed for dropping
+F1-47,K10,threshold,0.08,0.2,2028-12-31,live
+F1-48,K10,second unlock,0.12,0.2,2028-12-31,live
+F1-49,K10,named purchase,0.06,0.67,2028-12-31,live
+F1-50,K10,beneficiary holds rent,0.06,0.2,2028-12-31,live
+F1-51,K10,AI saving reaches cut,0.04,0.2,2028-12-31,proposed for dropping
+F1-52,K11,threshold,0.2,0.35,2028-12-31,live
+F1-53,K11,second unlock,0.12,0.2,2028-12-31,live
+F1-54,K11,named purchase,0.12,0.15,2028-12-31,live
+F1-55,K11,beneficiary holds rent,0.7,0.75,2028-12-31,live
+F1-56,K11,AI saving reaches cut,0.08,0.15,2028-12-31,proposed for dropping
+F1-57,K12,other,0.05,0.25,2028-12-31,live
+F1-58,K12,second unlock,0.15,0.13,2028-12-31,live
+F1-59,K12,named purchase,0.08,0.1,2028-12-31,live
+F1-60,K12,beneficiary holds rent,0.06,0.2,2028-12-31,live
+F1-61,K12,AI saving reaches cut,0.05,0.25,2028-12-31,proposed for dropping
+F1-62,K13,threshold,0.08,0.15,2028-12-31,live
+F1-63,K13,second unlock,0.12,0.15,2028-12-31,live
+F1-64,K13,named purchase,0.12,0.08,2028-12-31,live
+F1-65,K13,beneficiary holds rent,0.82,0.77,2028-12-31,live
+F1-66,K13,AI saving reaches cut,0.08,0.15,2028-12-31,proposed for dropping
+F1-67,C01,threshold,0.1,0.25,2028-12-31,live
+F1-68,C01,second unlock,0.22,0.33,2028-12-31,live
+F1-69,C01,other,0.15,0.25,2028-12-31,live
+F1-70,C01,beneficiary holds rent,0.18,0.4,2028-12-31,live
+F1-71,C04,threshold,0.2,0.7,2028-12-31,live
+F1-72,C04,second unlock,0.35,0.12,2028-12-31,live
+F1-73,C04,other,0.25,0.7,2028-12-31,live
+F1-74,C04,beneficiary holds rent,0.1,0.2,2028-12-31,live
+F2-01,D02,threshold,0.34,0.39,2028-09-30,live
+F2-02,D02,second unlock,0.12,0.18,2028-12-31,live
+F2-03,D02,named purchase,0.1,0.29,2028-12-31,live
+F2-04,D02,beneficiary holds rent,0.08,0.44,2028-12-31,live
+F2-05,D03,threshold,0.25,0.44,2028-12-31,live
+F2-06,D03,second unlock,0.15,0.44,2028-12-31,live
+F2-07,D03,named purchase,0.12,0.44,2028-12-31,live
+F2-08,D03,beneficiary holds rent,0.09,0.77,2028-12-31,live
+F2-09,D03,beneficiary holds rent,0.03,0.23,2028-12-31,live
+F2-10,D04,threshold,0.16,0.1,2027-12-31,live
+F2-11,D04,second unlock,0.14,0.08,2028-12-31,live
+F2-12,D04,named purchase,0.11,0.03,2028-12-31,live
+F2-13,D04,beneficiary holds rent,0.72,0.67,2028-12-31,live
+F2-14,D04,beneficiary holds rent,0.08,,2028-12-31,dropped
+F2-15,D04,beneficiary holds rent,0.18,0.08,2028-12-31,live
+F2-16,D05,threshold,0.25,0.36,2028-12-31,live
+F2-17,D05,second unlock,0.15,0.36,2028-12-31,live
+F2-18,D05,named purchase,0.12,0.77,2028-12-31,live
+F2-19,D05,beneficiary holds rent,0.08,0.77,2028-12-31,live
+F2-20,D05,beneficiary holds rent,0.4,0.77,2028-12-31,live
+F2-21,D10,threshold,0.07,0.015,2028-12-31,live
+F2-22,D10,second unlock,0.06,0.015,2028-12-31,live
+F2-23,D10,named purchase,0.04,0.015,2028-12-31,live
+F2-24,D10,beneficiary holds rent,0.86,0.75,2028-12-31,live
+F2-25,D11,threshold,0.16,0.23,2028-12-31,live
+F2-26,D11,second unlock,0.12,0.08,2028-12-31,live
+F2-27,D11,named purchase,0.18,0.08,2028-12-31,live
+F2-28,D11,beneficiary holds rent,0.88,0.92,2028-12-31,live
+F2-29,D12,threshold,0.25,0.75,2028-12-31,live
+F2-30,D12,second unlock,0.35,0.75,2028-12-31,live
+F2-31,D12,named purchase,0.2,0.12,2028-12-31,live
+F2-32,D12,beneficiary holds rent,0.55,0.7,2028-12-31,live
+F2-33,D13,threshold,0.08,0.05,2028-12-31,live
+F2-34,D13,second unlock,0.12,0.1,2028-12-31,live
+F2-35,D13,named purchase,0.1,0.12,2028-12-31,live
+F2-36,D13,beneficiary holds rent,0.82,0.8,2028-12-31,live
+F2-37,D14,threshold,0.05,0.02,2028-12-31,live
+F2-38,D14,second unlock,0.04,0.12,2028-12-31,live
+F2-39,D14,named purchase,0.03,0.02,2028-12-31,live
+F2-40,D14,beneficiary holds rent,0.05,0.33,2028-12-31,live
+F2-41,D16,threshold,0.06,0.11,2028-12-31,live
+F2-42,D16,second unlock,0.07,0.43,2028-12-31,live
+F2-43,D16,named purchase,0.35,0.1,2028-12-31,live
+F2-44,D16,beneficiary holds rent,0.82,0.77,2028-12-31,live
+F2-45,D17,threshold,0.08,0.12,2028-12-31,live
+F2-46,D17,second unlock,0.1,0.15,2028-12-31,live
+F2-47,D17,named purchase,0.12,0.04,2028-12-31,live
+F2-48,D17,beneficiary holds rent,0.78,0.7,2028-12-31,live
+F2-49,D18,threshold,0.12,0.2,2028-12-31,live
+F2-50,D18,second unlock,0.12,0.15,2028-12-31,live
+F2-51,D18,named purchase,0.08,0.17,2028-12-31,live
+F2-52,D18,beneficiary holds rent,0.4,0.7,2028-12-31,live
+F2-53,Q01,threshold,0.1,0.36,2028-06-30,live
+F3-01,G01,second unlock,0.12,0.3,2028-12-31,live
+F3-02,G01,named purchase,0.08,0.3,2028-12-31,live
+F3-03,G01,other,0.4,0.3,2028-12-31,live
+F3-04,G01,beneficiary holds rent,0.12,0.15,2028-12-31,live
+F3-05,G01,beneficiary holds rent,0.22,0.7,2028-12-31,live
+F3-06,G02,threshold,0.16,0.15,2028-12-31,live
+F3-07,G02,second unlock,0.1,0.15,2028-12-31,live
+F3-08,G02,named purchase,0.3,0.4,2028-06-30,live
+F3-09,G02,beneficiary holds rent,0.12,0.2,2028-12-31,live
+F3-10,G03,threshold,0.2,0.25,2028-12-31,live
+F3-11,G03,second unlock,0.15,0.25,2028-12-31,live
+F3-12,G03,named purchase,0.15,0.44,2028-12-31,live
+F3-13,G03,beneficiary holds rent,0.86,0.44,2028-12-31,live
+F3-14,G04,second unlock,0.12,0.19,2028-12-31,live
+F3-15,G04,other,0.3,0.03,2028-12-31,live
+F3-16,G04,named purchase,0.62,0.7,2027-12-31,live
+F3-17,G04,beneficiary holds rent,0.66,0.6,2028-12-31,live
+F3-18,G05,threshold,0.12,0.08,2028-12-31,live
+F3-19,G05,second unlock,0.08,0.1,2028-12-31,live
+F3-20,G05,named purchase,0.04,0.03,2028-12-31,live
+F3-21,G05,beneficiary holds rent,0.09,0.041,2028-12-31,live
+F3-22,G06,second unlock,0.18,0.055,2028-12-31,live
+F3-23,G06,other,0.78,0.85,2028-12-31,live
+F3-24,G06,named purchase,0.06,0.055,2028-12-31,live
+F3-25,G06,beneficiary holds rent,0.75,0.85,2028-12-31,live
+F3-26,I02,threshold,0.16,0.49,2028-12-31,live
+F3-27,I02,second unlock,0.2,0.03,2028-12-31,live
+F3-28,I02,named purchase,0.1,0.03,2028-12-31,live
+F3-29,I02,beneficiary holds rent,0.74,0.7,2028-12-31,live
+F3-30,I04,threshold,0.16,0.337,2028-12-31,live
+F3-31,I04,second unlock,0.42,0.25,2028-12-31,live
+F3-32,I04,named purchase,0.28,0.67,2028-12-31,live
+F3-33,I04,beneficiary holds rent,0.74,0.8,2028-12-31,live

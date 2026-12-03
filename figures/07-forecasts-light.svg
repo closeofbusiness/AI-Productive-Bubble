@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 950" width="1200" height="950" role="img"><title>Scatter of 141 live draft forecasts against their reference probabilities.</title><rect width="1200" height="950" fill="#FFFFFF"/>
+<line x1="48.0" y1="22.0" x2="1152.0" y2="22.0" stroke="#141923" stroke-width="2" stroke-linecap="round"/>
+<rect x="48.0" y="19.0" width="96.0" height="6.0" rx="0" fill="#1B4D7E" opacity="1"/>
+<text x="48.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1B4D7E" text-anchor="start" letter-spacing="2">EXHIBIT 7</text>
+<text x="1152.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5A6577" text-anchor="end" letter-spacing="1.5">THE FORECASTS</text>
+<text x="48.0" y="104.0" font-family="Georgia, 'Times New Roman', serif" font-size="35" font-weight="700" fill="#141923" text-anchor="start">94 of 141 live draft forecasts sit below</text>
+<text x="48.0" y="146.0" font-family="Georgia, 'Times New Roman', serif" font-size="35" font-weight="700" fill="#141923" text-anchor="start">the reference they will be scored against</text>
+<text x="48.0" y="186.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#5A6577" text-anchor="start">Our probability against a reference, usually the base rate from past cases. Larger dots are several forecasts</text>
+<path d="M150 790 L710 230 L710 790 Z" fill="#F4F6F9"/>
+<line x1="150.0" y1="790.0" x2="710.0" y2="790.0" stroke="#DCE1E8" stroke-width="1" stroke-linecap="round"/>
+<text x="136.0" y="797.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5A6577" text-anchor="end">0%</text>
+<text x="150.0" y="820.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5A6577" text-anchor="middle">0%</text>
+<line x1="150.0" y1="650.0" x2="710.0" y2="650.0" stroke="#DCE1E8" stroke-width="1" stroke-linecap="round"/>
+<text x="136.0" y="657.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5A6577" text-anchor="end">25%</text>
+<text x="290.0" y="820.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5A6577" text-anchor="middle">25%</text>
+<line x1="150.0" y1="510.0" x2="710.0" y2="510.0" stroke="#DCE1E8" stroke-width="1" stroke-linecap="round"/>
+<text x="136.0" y="517.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5A6577" text-anchor="end">50%</text>
+<text x="430.0" y="820.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5A6577" text-anchor="middle">50%</text>
+<line x1="150.0" y1="370.0" x2="710.0" y2="370.0" stroke="#DCE1E8" stroke-width="1" stroke-linecap="round"/>
+<text x="136.0" y="377.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5A6577" text-anchor="end">75%</text>
+<text x="570.0" y="820.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5A6577" text-anchor="middle">75%</text>
+<line x1="150.0" y1="230.0" x2="710.0" y2="230.0" stroke="#DCE1E8" stroke-width="1" stroke-linecap="round"/>
+<text x="136.0" y="237.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5A6577" text-anchor="end">100%</text>
+<text x="710.0" y="820.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5A6577" text-anchor="middle">100%</text>
+<line x1="150.0" y1="790.0" x2="710.0" y2="230.0" stroke="#8C96A6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="262.0" cy="722.8" r="17.1" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="194.8" cy="722.8" r="14.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="234.0" cy="722.8" r="14.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="234.0" cy="734.0" r="12.1" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="206.0" cy="745.2" r="12.1" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="581.2" cy="330.8" r="12.1" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="542.0" cy="566.0" r="9.9" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="334.8" cy="666.8" r="9.9" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="262.0" cy="756.4" r="9.9" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="290.0" cy="706.0" r="9.9" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="396.4" cy="706.0" r="9.9" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="194.8" cy="689.2" r="9.9" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="570.0" cy="330.8" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="228.4" cy="734.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="525.2" cy="650.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="290.0" cy="722.8" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="631.6" cy="370.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="334.8" cy="588.4" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="525.2" cy="700.4" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="570.0" cy="465.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="239.6" cy="706.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="170.2" cy="745.2" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="581.2" cy="577.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="620.4" cy="465.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="234.0" cy="689.2" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="217.2" cy="700.4" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="262.0" cy="711.6" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="486.0" cy="482.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="290.0" cy="711.6" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="581.2" cy="420.4" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="598.0" cy="554.8" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="570.0" cy="342.0" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="278.8" cy="666.8" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="262.0" cy="700.4" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="278.8" cy="734.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="374.0" cy="745.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="262.0" cy="745.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="525.2" cy="756.4" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="346.0" cy="678.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="570.0" cy="398.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="290.0" cy="762.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="222.8" cy="706.0" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="234.0" cy="745.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="290.0" cy="734.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="374.0" cy="689.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="542.0" cy="678.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="217.2" cy="594.0" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="542.0" cy="650.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="262.0" cy="734.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="368.4" cy="599.6" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="250.8" cy="722.8" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="312.4" cy="734.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="396.4" cy="745.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="396.4" cy="650.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="396.4" cy="722.8" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="581.2" cy="739.6" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="278.8" cy="773.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="206.0" cy="700.4" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="194.8" cy="711.6" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="166.8" cy="728.4" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="525.2" cy="386.8" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="351.6" cy="650.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="351.6" cy="706.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="581.2" cy="722.8" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="581.2" cy="745.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="581.2" cy="566.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="158.4" cy="750.8" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="158.4" cy="756.4" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="158.4" cy="767.6" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="570.0" cy="308.4" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="278.8" cy="700.4" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="665.2" cy="297.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="570.0" cy="650.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="570.0" cy="594.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="217.2" cy="678.0" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="542.0" cy="482.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="178.0" cy="745.2" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="206.0" cy="722.8" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="217.2" cy="734.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="598.0" cy="330.8" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="161.2" cy="762.0" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="217.2" cy="767.6" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="161.2" cy="773.2" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="334.8" cy="762.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="211.6" cy="756.4" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="390.8" cy="750.8" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="206.0" cy="594.0" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="217.2" cy="745.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="172.4" cy="722.8" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="542.0" cy="353.2" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="245.2" cy="745.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="351.6" cy="734.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="318.0" cy="722.8" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="318.0" cy="745.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="318.0" cy="566.0" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="542.0" cy="666.8" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="234.0" cy="700.4" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="374.0" cy="622.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="290.0" cy="678.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="396.4" cy="308.4" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="256.4" cy="722.8" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="166.8" cy="622.0" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="542.0" cy="442.8" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="486.0" cy="420.4" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="166.8" cy="767.6" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="173.0" cy="739.6" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="180.8" cy="689.2" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="626.0" cy="353.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="180.8" cy="756.4" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="626.0" cy="370.0" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="424.4" cy="700.4" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="166.8" cy="678.0" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="166.8" cy="734.0" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="542.0" cy="375.6" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="338.7" cy="700.4" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="290.0" cy="554.8" r="7.0" fill="#B0701C" fill-opacity="0.6"/>
+<circle cx="525.2" cy="633.2" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<circle cx="598.0" cy="375.6" r="7.0" fill="#1B4D7E" fill-opacity="0.6"/>
+<text x="430.0" y="852.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5A6577" text-anchor="middle">Reference probability</text>
+<text transform="translate(62 510) rotate(-90)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5A6577" text-anchor="middle">Our probability</text>
+<text x="166.0" y="262.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#B0701C" text-anchor="start">We say more likely</text>
+<text x="700.0" y="529.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1B4D7E" text-anchor="end">We say less likely</text>
+<text x="760.0" y="290.0" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#141923" text-anchor="start">25%</text>
+<text x="760.0" y="326.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#5A6577" text-anchor="start">average probability</text>
+<text x="760.0" y="354.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#5A6577" text-anchor="start">we assign</text>
+<line x1="760.0" y1="382.0" x2="1152.0" y2="382.0" stroke="#DCE1E8" stroke-width="1" stroke-linecap="round"/>
+<text x="760.0" y="450.0" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#141923" text-anchor="start">35%</text>
+<text x="760.0" y="486.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#5A6577" text-anchor="start">average reference</text>
+<text x="760.0" y="514.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#5A6577" text-anchor="start">for the same events</text>
+<line x1="760.0" y1="542.0" x2="1152.0" y2="542.0" stroke="#DCE1E8" stroke-width="1" stroke-linecap="round"/>
+<text x="760.0" y="610.0" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#141923" text-anchor="start">Dec 2028</text>
+<text x="760.0" y="646.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#5A6577" text-anchor="start">last resolution date,</text>
+<text x="760.0" y="674.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#5A6577" text-anchor="start">when most are decided</text>
+<line x1="760.0" y1="702.0" x2="1152.0" y2="702.0" stroke="#DCE1E8" stroke-width="1" stroke-linecap="round"/>
+<text x="760.0" y="746.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#141923" text-anchor="start">If the references are right,</text>
+<text x="760.0" y="774.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#141923" text-anchor="start">we will score worse than they do.</text>
+<line x1="48.0" y1="870.0" x2="1152.0" y2="870.0" stroke="#DCE1E8" stroke-width="1" stroke-linecap="round"/>
+<text x="48.0" y="899.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#5A6577" text-anchor="start">Not plotted: 19 of the 160 drafts that are dropped, proposed for dropping or due to be restated.</text>
+<text x="48.0" y="926.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#5A6577" text-anchor="start">Source: data/forecasts.csv; 09_Forecast_Sheet.md, 16 Nov 2026. Scores are Brier scores (05 §7).</text>
+</svg>

@@ -1,0 +1,62 @@
+id,round,business_idea,industry,verdict
+K01,1,One-person multinational,Wholesale and retail,passes
+K02,1,Infill housing,Construction,passes
+K03,1,Batch-of-one parts,"Made-to-order parts, moulding and repair of machinery",passes
+K04,1,Physical-goods micro-brands,Light consumer goods,passes
+K05,1,Services exports,"Professional, scientific, technical",passes
+K06,1,Unstaffed shops,Wholesale and retail,passes
+K07,1,Small clinics,Health and social care,passes
+K08,1,Land titles,Finance and insurance,passes
+K09,1,Regulated goods across borders,Chemicals and pharmaceuticals,passes
+K10,1,Power overbuild,Process materials and fuels,passes
+K11,1,Legacy part → CAD,"Made-to-order parts, moulding and repair of machinery",passes
+K12,1,Shops below today's catchment,Wholesale and retail,passes
+K13,1,Direct primary care below today's panel,Health and social care,passes
+C01,2,Sub-scale solar,Energy supply,passes
+C02,2,Batteries for clinics and shops,Energy supply,fails
+C03,2,UPI and Pix stall books,Wholesale and retail,fails
+C04,2,Small-plot drone spraying,"Agriculture, forestry, fishing",passes
+C05,2,Herd and seed genetics,"Agriculture, forestry, fishing",fails
+D01,3,Unsigned bookkeeping by speech,"Professional, scientific, technical",fails
+D02,3,Unsigned production drawings,"Professional, scientific, technical",passes
+D03,3,Maintenance of existing software,"Telecoms, IT and information services",passes
+D04,3,"Unlicensed field visit (cleaner, handyman)",Administrative and support,passes
+D05,3,Landlord maintenance coordination,Real estate,passes
+D06,3,Spray or seed off a free scene,"Professional, scientific, technical",fails
+D07,3,Floor plan from a cheap scan,"Professional, scientific, technical",fails
+D08,3,Private one-machine sale,"Machinery, equipment, vehicles and devices",fails
+D09,3,Stall shelf count,Wholesale and retail,fails
+D10,3,First water-based EU cosmetic,Chemicals and pharmaceuticals,passes
+D11,3,Rail spare by a non-OEM bureau,"Machinery, equipment, vehicles and devices",passes
+D12,3,Next device part number,"Machinery, equipment, vehicles and devices",passes
+D13,3,Food-contact kitchenware import,Wholesale and retail,passes
+D14,3,"Non-electric toy, one design",Light consumer goods,passes
+D15,3,UK reaction-to-fire SKU,Process materials and fuels,fails
+D16,3,Non-radio electrical SKU,"Machinery, equipment, vehicles and devices",passes
+D17,3,Patient-matched devices,"Machinery, equipment, vehicles and devices",passes
+D18,3,Marine replacement part,"Machinery, equipment, vehicles and devices",passes
+G01,4,"Unsigned bookkeeping, at the buyer's screen","Professional, scientific, technical",passes
+G02,4,Unsigned internal drawings,"Professional, scientific, technical",passes
+G03,4,Used-machine private sale,"Machinery, equipment, vehicles and devices",passes
+G04,4,Printed lattice footwear,Light consumer goods,passes
+G05,4,Circuit boards for non-designers,"Machinery, equipment, vehicles and devices",passes
+G06,4,Security posts,Administrative and support,passes
+G07,4,GST threshold micro-sellers,Wholesale and retail,fails
+I01,5,Aluminium bridge moulds,"Made-to-order parts, moulding and repair of machinery",fails
+I02,5,Laser-cut sheet parts,"Made-to-order parts, moulding and repair of machinery",passes
+I03,5,Printed prosthetic sockets,"Machinery, equipment, vehicles and devices",fails
+I04,5,Photonic multi-project-wafer cell,"Machinery, equipment, vehicles and devices",passes
+I05,5,Digital or product chip on a shuttle,"Machinery, equipment, vehicles and devices",fails
+I06,5,Enclosures,"Machinery, equipment, vehicles and devices",fails
+I07,5,Functional gene from Twist,"Food, beverages, tobacco",fails
+I08,5,Crown CAD,"Machinery, equipment, vehicles and devices",fails
+I09,5,Cosmetic master batch,Chemicals and pharmaceuticals,fails
+N01,6,"Commercial miniature sculpt, small tabletop brands",Light consumer goods,fails
+N02,6,Organic jewellery CAD,Light consumer goods,fails
+N03,6,"One-wall, one-beam structural pack",Construction,fails
+N04,6,Osteotomy guide made in-house by a hospital,"Machinery, equipment, vehicles and devices",fails
+N05,6,Graded pattern for a new style,Light consumer goods,fails
+N06,6,Sand mould and gating file,Process materials and fuels,fails
+N07,6,Off-catalogue small-boat hull,"Machinery, equipment, vehicles and devices",fails
+N08,6,"EV conversion, vehicle with no design","Machinery, equipment, vehicles and devices",fails
+N09,6,Bespoke titanium crank or dropout,"Machinery, equipment, vehicles and devices",fails
