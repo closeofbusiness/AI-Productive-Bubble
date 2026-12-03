@@ -2,6 +2,8 @@
 
 Infrastructure booms overbuild. Sometimes the cheap capacity they leave behind founds businesses nobody planned for: fibre laid in the dot-com boom later carried Netflix and YouTube. This project asks which businesses the AI build-out could make possible **where the customer is buying something other than AI**, and turns the answers into dated forecasts that will be scored.
 
+**[Open the interactive version](https://closeofbusiness.github.io/AI-Productive-Bubble/)** to explore the booms, the 61 ideas and the forecasts.
+
 **Research in progress.** The forecasts are drafts until 31 January 2027. Figures are as of 16 November 2026.
 
 ## In brief
@@ -142,6 +144,7 @@ AI models do most of the reading, searching and drafting: Claude supervises, Gro
 
 | If you want | Open |
 |---|---|
+| To explore the exhibits | [The interactive page](https://closeofbusiness.github.io/AI-Productive-Bubble/) |
 | The history: 13 booms studied in depth, 9 scouted, and the rules drawn from them | [`01_Historic_and_Logic_Map.md`](01_Historic_and_Logic_Map.md), with sources in [`research/episodes/`](research/episodes) |
 | Where AI lowers a general cost, and for whom | [`03_AI_Enablement_Map.md`](03_AI_Enablement_Map.md) |
 | The question, the gates and the scoring rules | [`05_Mission_Statement.md`](05_Mission_Statement.md), drawn as a flow in [`06_Mission_Logic_Map.md`](06_Mission_Logic_Map.md) |

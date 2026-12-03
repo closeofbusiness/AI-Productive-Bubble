@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Productive Bubbles and the AI infrastructure boom</title>
+<meta name="description" content="Which businesses could the AI build-out make possible? 13 past booms studied in depth, 61 business ideas tested, 160 dated draft forecasts.">
+<meta property="og:title" content="Productive Bubbles and the AI infrastructure boom">
+<meta property="og:description" content="Who builds the next business on what an infrastructure boom leaves cheap?">
+<meta property="og:image" content="https://closeofbusiness.github.io/AI-Productive-Bubble/figures/social-preview.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230A1628'/%3E%3Cpath d='M6 8l8 5 4 8 8 4' fill='none' stroke='%23E9B765' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <span class="tag">Research in progress</span>
+      <h1>Productive Bubbles</h1>
+      <p class="sub">and the AI infrastructure boom</p>
+      <p class="lede">Infrastructure booms overbuild. Sometimes the cheap capacity they leave behind founds businesses nobody planned for, as fibre did for Netflix and YouTube. Which businesses could the AI build-out make possible, where the customer is buying something other than AI?</p>
+    </div>
+    <svg id="race" viewBox="0 0 660 430" role="group" aria-label="Price of the input each boom made cheap, start = 100, log scale"></svg>
+  </div>
+  <div class="stats" id="stats"></div>
+</div></header>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#history">History</a><a href="#fibre">Fibre test</a><a href="#ideas">The ideas</a><a href="#blockers">Blockers</a><a href="#forecasts">Forecasts</a><a href="#calendar">Calendar</a>
+  <a href="https://github.com/closeofbusiness/AI-Productive-Bubble">GitHub ↗</a>
+</div></nav>
+
+<main class="wrap">
+<div id="err">The data files could not be loaded. The same exhibits are on the <a href="https://github.com/closeofbusiness/AI-Productive-Bubble">GitHub page</a>.</div>
+
+<section id="history">
+  <div class="head"><h2 id="h-hist">What past booms left behind</h2><p>Select a boom for its price fall and the research notes behind it.</p></div>
+  <div id="tl"></div>
+  <p class="src">Red: no new business founded. Most founded businesses were small next to those that would have grown anyway. The time axis skips 1650 to 1785.</p>
+</section>
+
+<section id="fibre">
+  <div class="head"><h2>When does cheap capacity open a new market? Try it on streaming</h2><p>A streaming service can work only once delivering the films costs less than the subscriber pays. Move the sliders to see when that happened.</p></div>
+  <div class="two">
+    <div id="bars"></div>
+    <div>
+      <div class="slide"><label for="hrs"><span>Viewing a month</span><b id="hv"></b></label><input type="range" id="hrs" min="2" max="90" value="18"></div>
+      <div class="slide"><label for="fee"><span>Monthly fee</span><b id="fv"></b></label><input type="range" id="fee" min="0.99" max="39.99" step="1" value="17.99"></div>
+      <p id="fsay" aria-live="polite"></p>
+      <button id="freset">Reset to the published case</button>
+    </div>
+  </div>
+  <p class="src">Modelled: US internet transit price × 3 Mbps × hours watched ÷ 720 hours in a month. Transit is a US midpoint series, not one quoted market price, and it is only part of what a service costs to run. Published case: 18 hours against a $17.99 plan.</p>
+</section>
+
+<section id="ideas">
+  <div class="head"><h2 id="h-ideas">The business ideas</h2><p>An idea passes if the product is not AI, if it could not pay at the old cost, and if the customer is not buying AI. Passing means worth tracking, not that it will work.</p></div>
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Verdict" id="vd"><button data-v="" aria-pressed="true">All</button><button data-v="passes" aria-pressed="false">Passes</button><button data-v="fails" aria-pressed="false">Fails</button></div>
+    <select id="ind" aria-label="Industry"></select>
+    <input type="search" id="q" placeholder="Search the ideas" aria-label="Search the ideas">
+    <span id="icount" aria-live="polite"></span>
+  </div>
+  <div class="two"><div class="tiles" id="tiles"></div><div class="card" id="card" aria-live="polite"></div></div>
+  <p class="src">Round 1 is a re-test: a first, stricter reading of the second test had failed 10 of its 13 ideas and was overruled. Descriptions are shortened from the <a href="https://github.com/closeofbusiness/AI-Productive-Bubble/blob/main/07_Chain_Register.md">register of ideas</a>, which is the authoritative text.</p>
+</section>
+
+<section id="blockers">
+  <div class="head"><h2 id="h-block">What holds businesses back</h2><p>The costs and constraints that keep the next buyer or entrant out, and what removed them elsewhere.</p></div>
+  <div class="tw"><table id="bt"></table></div>
+  <p class="src">Covers the cases on record for each class. A further class, rights clearance, is provisional and not shown. Source: <a href="https://github.com/closeofbusiness/AI-Productive-Bubble/blob/main/08_Blocker_Register.md">blocker register</a>.</p>
+</section>
+
+<section id="forecasts">
+  <div class="head"><h2 id="h-fc">The forecasts</h2><p>Each dot is a live draft forecast: our probability against the reference it will be scored against, usually the base rate from past cases. Larger dots are several forecasts.</p></div>
+  <div class="controls">
+    <select id="et" aria-label="Type of event"></select>
+    <select id="fi" aria-label="Business idea"></select>
+    <div class="seg" role="group" aria-label="Our view" id="side"><button data-v="" aria-pressed="true">All</button><button data-v="up" aria-pressed="false">We say more likely</button><button data-v="dn" aria-pressed="false">Less likely</button></div>
+  </div>
+  <div class="two"><svg id="sc" viewBox="0 0 700 640" role="img" aria-label="Scatter of our probability against the reference probability. The table below lists every forecast."></svg><div class="big" id="sum" aria-live="polite"></div></div>
+  <details><summary>Show these forecasts as a table</summary><div class="scroll"><table><thead><tr><th>ID</th><th>What must happen</th><th class="num">Ours</th><th class="num">Reference</th><th class="num">By</th></tr></thead><tbody id="ft"></tbody></table></div></details>
+  <p class="src" id="fsrc"></p>
+</section>
+
+<section id="calendar">
+  <div class="head"><h2>Forecasts lock before the outcomes are known</h2></div>
+  <div class="cal">
+    <div><b>31 Jan 2027</b><span>Forecasts lock <span id="cd"></span></span></div>
+    <div><b>From 31 Mar 2027</b><span>Price checks every two months</span></div>
+    <div><b>Oct 2027</b><span>First scoring, of events already decided</span></div>
+    <div><b>31 Dec 2028</b><span id="res"></span></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <b>Limits</b>
+  <ul>
+    <li>The method screens ideas out. It cannot pick winners, and nothing here is investment advice.</li>
+    <li>No forecast is locked yet, and verdicts are proposals until ruled on.</li>
+    <li>Many prices come from vendors' own pages or filings.</li>
+    <li>AI models did most of the reading and drafting. Nothing they return counts as evidence until the cited page has been opened and the quoted sentence found on it.</li>
+  </ul>
+  <p>Data as of 16 November 2026, from the <a href="https://github.com/closeofbusiness/AI-Productive-Bubble/tree/main/data">files in the repository</a>. © 2026 the Productive Bubbles project, <a href="https://github.com/closeofbusiness/AI-Productive-Bubble/blob/main/LICENSE">CC BY 4.0</a>. This page sets no cookies.</p>
+</div></footer>
+<div id="tip" role="status"></div>
+<script src="site/app.js"></script>
+</body>
+</html>

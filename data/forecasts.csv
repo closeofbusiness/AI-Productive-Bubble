@@ -1,161 +1,161 @@
-id,chain,event_type,probability,reference_probability,resolves_by,status_16_nov_2026
-F1-01,K01,threshold,0.4,0.7,2028-12-31,live
-F1-02,K01,second unlock,0.12,0.2,2028-12-31,live
-F1-03,K01,other,0.1,0.15,2028-12-31,live
-F1-04,K01,beneficiary holds rent,0.82,0.75,2028-12-31,live
-F1-05,K01,AI saving reaches cut,0.12,0.15,2028-12-31,proposed for dropping
-F1-06,K02,threshold,0.1,0.14,2028-12-31,live
-F1-07,K02,second unlock,0.25,0.67,2028-12-31,live
-F1-08,K02,other,0.12,0.25,2028-09-30,live
-F1-09,K02,beneficiary holds rent,0.75,0.86,2028-09-30,live
-F1-10,K02,AI saving reaches cut,0.06,0.14,2028-12-31,proposed for dropping
-F1-11,K03,threshold,0.36,0.33,2028-12-31,live
-F1-12,K03,second unlock,0.16,0.67,2028-12-31,live
-F1-13,K03,named purchase,0.22,0.33,2028-12-31,live
-F1-14,K03,beneficiary holds rent,0.58,0.75,2028-12-31,live
-F1-15,K03,AI saving reaches cut,0.1,0.33,2028-12-31,proposed for dropping
-F1-16,K04,threshold,0.15,0.16,2028-12-31,live
-F1-17,K04,second unlock,0.08,0.036,2028-12-31,live
-F1-18,K04,named purchase,0.38,0.77,2027-12-31,live
-F1-19,K04,beneficiary holds rent,0.58,0.84,2028-04-30,live
-F1-20,K04,AI saving reaches cut,0.08,0.036,2028-12-31,proposed for dropping
-F1-21,K05,threshold,0.28,0.35,2028-12-31,to be restated before the lock
-F1-22,K05,second unlock,0.18,0.15,2028-12-31,live
-F1-23,K05,named purchase,0.16,0.12,2028-12-31,live
-F1-24,K05,beneficiary holds rent,0.14,0.2,2028-12-31,live
-F1-25,K05,beneficiary holds rent,0.55,0.6,2028-12-31,live
-F1-26,K05,AI saving reaches cut,0.28,0.35,2028-12-31,proposed for dropping
-F1-27,K06,threshold,0.12,0.2,2028-12-31,live
-F1-28,K06,second unlock,0.14,0.25,2028-12-31,live
-F1-29,K06,other,0.66,0.77,2028-12-31,live
-F1-30,K06,beneficiary holds rent,0.42,0.8,2028-12-31,live
-F1-31,K06,AI saving reaches cut,0.08,0.2,2028-12-31,proposed for dropping
-F1-32,K07,threshold,0.08,0.33,2028-12-31,to be restated before the lock
-F1-33,K07,second unlock,0.1,0.03,2028-12-31,to be restated before the lock
-F1-34,K07,named purchase,0.08,0.67,2028-12-31,to be restated before the lock
-F1-35,K07,beneficiary holds rent,0.07,0.8,2028-12-31,to be restated before the lock
-F1-36,K07,AI saving reaches cut,0.08,0.03,2028-12-31,to be restated before the lock
-F1-37,K08,threshold,0.8,0.75,2028-12-31,live
-F1-38,K08,other,0.08,0.1,2028-12-31,live
-F1-39,K08,named purchase,0.22,0.23,2028-12-31,live
-F1-40,K08,beneficiary holds rent,0.12,0.08,2028-12-31,live
-F1-41,K08,AI saving reaches cut,0.06,0.08,2028-12-31,proposed for dropping
-F1-42,K09,threshold,0.16,0.2,2028-12-31,live
-F1-43,K09,second unlock,0.1,0.23,2028-12-31,live
-F1-44,K09,second unlock,0.08,0.4,2028-12-31,live
-F1-45,K09,beneficiary holds rent,0.82,0.77,2028-12-31,live
-F1-46,K09,AI saving reaches cut,0.12,0.2,2028-12-31,proposed for dropping
-F1-47,K10,threshold,0.08,0.2,2028-12-31,live
-F1-48,K10,second unlock,0.12,0.2,2028-12-31,live
-F1-49,K10,named purchase,0.06,0.67,2028-12-31,live
-F1-50,K10,beneficiary holds rent,0.06,0.2,2028-12-31,live
-F1-51,K10,AI saving reaches cut,0.04,0.2,2028-12-31,proposed for dropping
-F1-52,K11,threshold,0.2,0.35,2028-12-31,live
-F1-53,K11,second unlock,0.12,0.2,2028-12-31,live
-F1-54,K11,named purchase,0.12,0.15,2028-12-31,live
-F1-55,K11,beneficiary holds rent,0.7,0.75,2028-12-31,live
-F1-56,K11,AI saving reaches cut,0.08,0.15,2028-12-31,proposed for dropping
-F1-57,K12,other,0.05,0.25,2028-12-31,live
-F1-58,K12,second unlock,0.15,0.13,2028-12-31,live
-F1-59,K12,named purchase,0.08,0.1,2028-12-31,live
-F1-60,K12,beneficiary holds rent,0.06,0.2,2028-12-31,live
-F1-61,K12,AI saving reaches cut,0.05,0.25,2028-12-31,proposed for dropping
-F1-62,K13,threshold,0.08,0.15,2028-12-31,live
-F1-63,K13,second unlock,0.12,0.15,2028-12-31,live
-F1-64,K13,named purchase,0.12,0.08,2028-12-31,live
-F1-65,K13,beneficiary holds rent,0.82,0.77,2028-12-31,live
-F1-66,K13,AI saving reaches cut,0.08,0.15,2028-12-31,proposed for dropping
-F1-67,C01,threshold,0.1,0.25,2028-12-31,live
-F1-68,C01,second unlock,0.22,0.33,2028-12-31,live
-F1-69,C01,other,0.15,0.25,2028-12-31,live
-F1-70,C01,beneficiary holds rent,0.18,0.4,2028-12-31,live
-F1-71,C04,threshold,0.2,0.7,2028-12-31,live
-F1-72,C04,second unlock,0.35,0.12,2028-12-31,live
-F1-73,C04,other,0.25,0.7,2028-12-31,live
-F1-74,C04,beneficiary holds rent,0.1,0.2,2028-12-31,live
-F2-01,D02,threshold,0.34,0.39,2028-09-30,live
-F2-02,D02,second unlock,0.12,0.18,2028-12-31,live
-F2-03,D02,named purchase,0.1,0.29,2028-12-31,live
-F2-04,D02,beneficiary holds rent,0.08,0.44,2028-12-31,live
-F2-05,D03,threshold,0.25,0.44,2028-12-31,live
-F2-06,D03,second unlock,0.15,0.44,2028-12-31,live
-F2-07,D03,named purchase,0.12,0.44,2028-12-31,live
-F2-08,D03,beneficiary holds rent,0.09,0.77,2028-12-31,live
-F2-09,D03,beneficiary holds rent,0.03,0.23,2028-12-31,live
-F2-10,D04,threshold,0.16,0.1,2027-12-31,live
-F2-11,D04,second unlock,0.14,0.08,2028-12-31,live
-F2-12,D04,named purchase,0.11,0.03,2028-12-31,live
-F2-13,D04,beneficiary holds rent,0.72,0.67,2028-12-31,live
-F2-14,D04,beneficiary holds rent,0.08,,2028-12-31,dropped
-F2-15,D04,beneficiary holds rent,0.18,0.08,2028-12-31,live
-F2-16,D05,threshold,0.25,0.36,2028-12-31,live
-F2-17,D05,second unlock,0.15,0.36,2028-12-31,live
-F2-18,D05,named purchase,0.12,0.77,2028-12-31,live
-F2-19,D05,beneficiary holds rent,0.08,0.77,2028-12-31,live
-F2-20,D05,beneficiary holds rent,0.4,0.77,2028-12-31,live
-F2-21,D10,threshold,0.07,0.015,2028-12-31,live
-F2-22,D10,second unlock,0.06,0.015,2028-12-31,live
-F2-23,D10,named purchase,0.04,0.015,2028-12-31,live
-F2-24,D10,beneficiary holds rent,0.86,0.75,2028-12-31,live
-F2-25,D11,threshold,0.16,0.23,2028-12-31,live
-F2-26,D11,second unlock,0.12,0.08,2028-12-31,live
-F2-27,D11,named purchase,0.18,0.08,2028-12-31,live
-F2-28,D11,beneficiary holds rent,0.88,0.92,2028-12-31,live
-F2-29,D12,threshold,0.25,0.75,2028-12-31,live
-F2-30,D12,second unlock,0.35,0.75,2028-12-31,live
-F2-31,D12,named purchase,0.2,0.12,2028-12-31,live
-F2-32,D12,beneficiary holds rent,0.55,0.7,2028-12-31,live
-F2-33,D13,threshold,0.08,0.05,2028-12-31,live
-F2-34,D13,second unlock,0.12,0.1,2028-12-31,live
-F2-35,D13,named purchase,0.1,0.12,2028-12-31,live
-F2-36,D13,beneficiary holds rent,0.82,0.8,2028-12-31,live
-F2-37,D14,threshold,0.05,0.02,2028-12-31,live
-F2-38,D14,second unlock,0.04,0.12,2028-12-31,live
-F2-39,D14,named purchase,0.03,0.02,2028-12-31,live
-F2-40,D14,beneficiary holds rent,0.05,0.33,2028-12-31,live
-F2-41,D16,threshold,0.06,0.11,2028-12-31,live
-F2-42,D16,second unlock,0.07,0.43,2028-12-31,live
-F2-43,D16,named purchase,0.35,0.1,2028-12-31,live
-F2-44,D16,beneficiary holds rent,0.82,0.77,2028-12-31,live
-F2-45,D17,threshold,0.08,0.12,2028-12-31,live
-F2-46,D17,second unlock,0.1,0.15,2028-12-31,live
-F2-47,D17,named purchase,0.12,0.04,2028-12-31,live
-F2-48,D17,beneficiary holds rent,0.78,0.7,2028-12-31,live
-F2-49,D18,threshold,0.12,0.2,2028-12-31,live
-F2-50,D18,second unlock,0.12,0.15,2028-12-31,live
-F2-51,D18,named purchase,0.08,0.17,2028-12-31,live
-F2-52,D18,beneficiary holds rent,0.4,0.7,2028-12-31,live
-F2-53,Q01,threshold,0.1,0.36,2028-06-30,live
-F3-01,G01,second unlock,0.12,0.3,2028-12-31,live
-F3-02,G01,named purchase,0.08,0.3,2028-12-31,live
-F3-03,G01,other,0.4,0.3,2028-12-31,live
-F3-04,G01,beneficiary holds rent,0.12,0.15,2028-12-31,live
-F3-05,G01,beneficiary holds rent,0.22,0.7,2028-12-31,live
-F3-06,G02,threshold,0.16,0.15,2028-12-31,live
-F3-07,G02,second unlock,0.1,0.15,2028-12-31,live
-F3-08,G02,named purchase,0.3,0.4,2028-06-30,live
-F3-09,G02,beneficiary holds rent,0.12,0.2,2028-12-31,live
-F3-10,G03,threshold,0.2,0.25,2028-12-31,live
-F3-11,G03,second unlock,0.15,0.25,2028-12-31,live
-F3-12,G03,named purchase,0.15,0.44,2028-12-31,live
-F3-13,G03,beneficiary holds rent,0.86,0.44,2028-12-31,live
-F3-14,G04,second unlock,0.12,0.19,2028-12-31,live
-F3-15,G04,other,0.3,0.03,2028-12-31,live
-F3-16,G04,named purchase,0.62,0.7,2027-12-31,live
-F3-17,G04,beneficiary holds rent,0.66,0.6,2028-12-31,live
-F3-18,G05,threshold,0.12,0.08,2028-12-31,live
-F3-19,G05,second unlock,0.08,0.1,2028-12-31,live
-F3-20,G05,named purchase,0.04,0.03,2028-12-31,live
-F3-21,G05,beneficiary holds rent,0.09,0.041,2028-12-31,live
-F3-22,G06,second unlock,0.18,0.055,2028-12-31,live
-F3-23,G06,other,0.78,0.85,2028-12-31,live
-F3-24,G06,named purchase,0.06,0.055,2028-12-31,live
-F3-25,G06,beneficiary holds rent,0.75,0.85,2028-12-31,live
-F3-26,I02,threshold,0.16,0.49,2028-12-31,live
-F3-27,I02,second unlock,0.2,0.03,2028-12-31,live
-F3-28,I02,named purchase,0.1,0.03,2028-12-31,live
-F3-29,I02,beneficiary holds rent,0.74,0.7,2028-12-31,live
-F3-30,I04,threshold,0.16,0.337,2028-12-31,live
-F3-31,I04,second unlock,0.42,0.25,2028-12-31,live
-F3-32,I04,named purchase,0.28,0.67,2028-12-31,live
-F3-33,I04,beneficiary holds rent,0.74,0.8,2028-12-31,live
+id,chain,event_type,probability,reference_probability,resolves_by,status_16_nov_2026,statement
+F1-01,K01,threshold,0.4,0.7,2028-12-31,live,"A public all-in annual price of $4,000 or less (in 2026 dollars) is posted for expanding a seller under $1 million into one extra country"
+F1-02,K01,second unlock,0.12,0.2,2028-12-31,live,"US Customs and Border Protection or the Federal Register again allows commercial imports up to $800 without formal entry by an owner, purchaser, or broker"
+F1-03,K01,other,0.1,0.15,2028-12-31,live,"Identified US exporters with 1 to 19 employees reach at least 100,000 firms and account for at least 6.0% of known US export value"
+F1-04,K01,beneficiary holds rent,0.82,0.75,2028-12-31,live,Firms with 500 or more employees still account for at least 60% of known US export value
+F1-05,K01,AI saving reaches cut,0.12,0.15,2028-12-31,proposed for dropping,Measured AI cost savings reach the reduction needed for a seller under $1 million to expand into one extra country
+F1-06,K02,threshold,0.1,0.14,2028-12-31,live,A public survey shows mean architecture and engineering costs at or below 4% of total project cost for completed one-off accessory dwelling units
+F1-07,K02,second unlock,0.25,0.67,2028-12-31,live,"Enacted California law repeals the Senate Bill 9 owner-occupancy affidavit, caps utility fees at 1% of permit value, or requires mortgage servicers to answer partial lien-release requests"
+F1-08,K02,other,0.12,0.25,2028-09-30,live,"California's housing department reports at least 1,000 Senate Bill 9 housing projects permitted or completed in 2027"
+F1-09,K02,beneficiary holds rent,0.75,0.86,2028-09-30,live,"California's housing department reports at least 15,177 accessory dwelling unit permits statewide in 2027"
+F1-10,K02,AI saving reaches cut,0.06,0.14,2028-12-31,proposed for dropping,Measured AI savings per California residential lot split reach the required reduction in fee and utility costs
+F1-11,K03,threshold,0.36,0.33,2028-12-31,live,A non-vendor source reports a single metal spare part made without a conventional die priced below its original manufacturer or pattern-tooled price
+F1-12,K03,second unlock,0.16,0.67,2028-12-31,live,An independent firm outside the original manufacturer and rail operator's workshop qualifies a metal rail spare to 3D-printing standard ISO/ASTM 52920 in 30 days or less
+F1-13,K03,named purchase,0.22,0.33,2028-12-31,live,"A named buyer outside rail original manufacturers, rail operators, and defence depots reports buying a single metal spare made by 3D printing or die-less forming"
+F1-14,K03,beneficiary holds rent,0.58,0.75,2028-12-31,live,Deutsche Bahn's reported annual savings from 3D-printed parts exceed the annual rail-spares revenue of any named independent platform in that same year
+F1-15,K03,AI saving reaches cut,0.1,0.33,2028-12-31,proposed for dropping,Measured AI savings on converting physical scans into design files reach the cost reduction needed for a non-operator to buy a single spare part
+F1-16,K04,threshold,0.15,0.16,2028-12-31,live,"Another footwear label reports at most 500 pairs made for €40 or less or delivered under £50, with at least half sold at 70% or more of retail"
+F1-17,K04,second unlock,0.08,0.036,2028-12-31,live,"A factory accepts a paid repeat footwear order with no human footwear designer, pattern-maker, or buying agent credited"
+F1-18,K04,named purchase,0.38,0.77,2027-12-31,live,A public report shows at least one paid pair of BERN TO RUN shoes sold to a buyer other than Bernstein
+F1-19,K04,beneficiary holds rent,0.58,0.84,2028-04-30,live,Meta's full-year 2027 average price per ad is higher than its full-year 2025 average
+F1-20,K04,AI saving reaches cut,0.08,0.036,2028-12-31,proposed for dropping,Measured AI cost savings reach the reduction needed to launch a footwear label under 100 pairs per colorway without a human designer
+F1-21,K05,threshold,0.28,0.35,2028-12-31,to be restated before the lock,A vendor publishes a rate card at or below $37.50 per purchased hour for low-stakes commercial machine interpreting
+F1-22,K05,second unlock,0.18,0.15,2028-12-31,live,"The OECD Services Trade Restrictiveness Index records qualification or licensing liberalization in accounting, architecture, engineering, or computer services in at least two of the four target countries"
+F1-23,K05,named purchase,0.16,0.12,2028-12-31,live,A named supplier in one of the four target countries sells non-AI services into the US or EU in 2027 or 2028 without an English-fluent salesperson
+F1-24,K05,beneficiary holds rent,0.14,0.2,2028-12-31,live,"Africa plus Latin America and the Caribbean exceed 2.5% of world information and communications technology services exports, and a named supplier in the four target countries keeps the profit"
+F1-25,K05,beneficiary holds rent,0.55,0.6,2028-12-31,live,"Africa, Latin America, and the Caribbean stay at or below 2.5% of world information and communications technology services exports, or trade reports still credit existing exporters"
+F1-26,K05,AI saving reaches cut,0.28,0.35,2028-12-31,proposed for dropping,Measured AI speech savings bring commercial machine interpreting to $37.50 or less per purchased hour
+F1-27,K06,threshold,0.12,0.2,2028-12-31,live,A grocery shop opens in a municipality that had no grocery store the prior year and operates with zero paid on-site staff hours in the latest year
+F1-28,K06,second unlock,0.14,0.25,2028-12-31,live,Sweden's rural grocery support grant rules (driftstöd) no longer require minimum staffed hours
+F1-29,K06,other,0.66,0.77,2028-12-31,live,A later Swedish accessibility report counts more than 205 unattended grocery shops
+F1-30,K06,beneficiary holds rent,0.42,0.8,2028-12-31,live,"A surviving unattended or hybrid grocery opened where an old store closed remains locally owned, not owned by a computer-vision vendor"
+F1-31,K06,AI saving reaches cut,0.08,0.2,2028-12-31,proposed for dropping,"Measured AI savings on restocking or shrinkage reach at least 180,044 Swedish kronor, matching the staffed-hours cost floor at a low-volume rural shop"
+F1-32,K07,threshold,0.08,0.33,2028-12-31,to be restated before the lock,"A peer-reviewed study or government release shows billing and insurance costs at or below $49,790.50 per physician-year in fee-for-service primary-care clinics with fewer than five physicians"
+F1-33,K07,second unlock,0.1,0.03,2028-12-31,to be restated before the lock,A study of clinics that still bill insurers shows a generative AI agent cuts prior-authorization hours by at least 50% compared with a basic software connection (API) alone
+F1-34,K07,named purchase,0.08,0.67,2028-12-31,to be restated before the lock,A non-vendor source reports a named clinic with fewer than five clinicians opened because a generative AI tool reduced documentation or billing costs
+F1-35,K07,beneficiary holds rent,0.07,0.8,2028-12-31,to be restated before the lock,A physician-owned clinic with fewer than five clinicians reports membership or visit revenue attributed to AI cost cuts rather than stopping insurance billing
+F1-36,K07,AI saving reaches cut,0.08,0.03,2028-12-31,to be restated before the lock,"A peer-reviewed study or government release attributes at least $49,790.50 per physician-year in net billing and insurance savings to generative AI at US fee-for-service primary-care practices under five physicians"
+F1-37,K08,threshold,0.8,0.75,2028-12-31,live,Rwanda's published land sale-transfer fee for a parcel up to 5 million Rwandan francs remains at or below 500 Rwandan francs
+F1-38,K08,other,0.08,0.1,2028-12-31,live,Indian parliamentary records show bank loans backed by India's SVAMITVA rural property cards reach at least 1.00% of distributed property cards
+F1-39,K08,named purchase,0.22,0.23,2028-12-31,live,Official records show a named bank issuing at least one loan backed by India's SVAMITVA rural property cards in Uttar Pradesh
+F1-40,K08,beneficiary holds rent,0.12,0.08,2028-12-31,live,"An entity outside banks, survey departments, and AI model vendors reports revenue attributed to India's SVAMITVA property cards or Rwanda's 2023 land-fee cut"
+F1-41,K08,AI saving reaches cut,0.06,0.08,2028-12-31,proposed for dropping,Measured AI savings on deed reading or property valuation reach the reduction needed to drive SVAMITVA property-card loans outside Rajasthan
+F1-42,K09,threshold,0.16,0.2,2028-12-31,live,"A laboratory publicly prices a water-based cosmetic compliance bundle (signed safety report plus microbiology, challenge, and stability tests) at €500 or less excluding VAT, without reusing a manufacturer's file"
+F1-43,K09,second unlock,0.1,0.23,2028-12-31,live,Faire's international selling guide states that Faire supplies the regulatory product file or acts as the exporter of record
+F1-44,K09,second unlock,0.08,0.4,2028-12-31,live,"Faire's documentation states that Faire, rather than the retailer, pays customs duties on a cosmetic or food product"
+F1-45,K09,beneficiary holds rent,0.82,0.77,2028-12-31,live,YouWish's cosmetic safety page still states that a qualified human assessor performs the assessment and does not name an AI model vendor as responsible person
+F1-46,K09,AI saving reaches cut,0.12,0.2,2028-12-31,proposed for dropping,Measured AI savings on drafting cosmetic safety files reach the €119.42 gap down to €500 for a brand without a factory file
+F1-47,K10,threshold,0.08,0.2,2028-12-31,live,"A US metal, water, or food plant holds a published power contract of $40 per megawatt-hour or less for at least 10 years from curtailed or data-center capacity"
+F1-48,K10,second unlock,0.12,0.2,2028-12-31,live,"A US metal, water, or food plant gets an executed grid interconnection or filed interruptible tariff on the export-constrained side of a West Texas or Panhandle grid bottleneck"
+F1-49,K10,named purchase,0.06,0.67,2028-12-31,live,"A buyer outside data centers, hyperscalers, neoclouds, and infrastructure funds takes primary aluminum, desalinated water, or food from a US plant on 10-year curtailed-renewable or data-center power up to $40/MWh"
+F1-50,K10,beneficiary holds rent,0.06,0.2,2028-12-31,live,"A metal, water, or food producer—not a hyperscaler, neocloud, data-center operator, or infrastructure fund—holds a 10-year US curtailed or data-center power contract at $40 per megawatt-hour or less"
+F1-51,K10,AI saving reaches cut,0.04,0.2,2028-12-31,proposed for dropping,Measured AI savings bridge the $57.70 industrial power gap or the $1.59 West-zone gap as a firm power offer to a non-AI plant
+F1-52,K11,threshold,0.2,0.35,2028-12-31,live,"A non-vendor test converts a worn part without drawings into a parametric 3D model within 0.1 mm tolerance for $100 or less, with no human rebuilding features"
+F1-53,K11,second unlock,0.12,0.2,2028-12-31,live,"Lloyd's Register, DNV, TÜV, the European Union Aviation Safety Agency, or a named insurer certifies or warrants a 3D-printed spare made from an AI scan for a non-original-manufacturer buyer"
+F1-54,K11,named purchase,0.12,0.15,2028-12-31,live,A firm outside original manufacturers and rail workshops buys a 3D-printed metal spare for an orphaned machine whose design AI built from a physical part without drawings
+F1-55,K11,beneficiary holds rent,0.7,0.75,2028-12-31,live,"The party paid for a certified 3D-printed spare or its certificate is still Replique, Deutsche Bahn's maintenance arm, Airbus/Satair, Lloyd's Register, DNV, or TÜV"
+F1-56,K11,AI saving reaches cut,0.08,0.15,2028-12-31,proposed for dropping,Measured AI savings on sellable 3D models exceed $1 million in qualification costs or achieve 0.1 mm accuracy at $100 or less
+F1-57,K12,other,0.05,0.25,2028-12-31,live,"At least ten unstaffed or hybrid Swedish groceries open after 16 Oct 2026 without rural grants, in settlements under 350 where locals own at least 10% of holiday homes"
+F1-58,K12,second unlock,0.15,0.13,2028-12-31,live,A supplier publishes a price or wins a tender for a single shared restocking visit serving more than one unstaffed grocery shop
+F1-59,K12,named purchase,0.08,0.1,2028-12-31,live,"A household shops at a Swedish unstaffed or hybrid grocery opened after 16 Oct 2026 without rural grants, in a settlement under 350 with 10%+ locally owned holiday homes"
+F1-60,K12,beneficiary holds rent,0.06,0.2,2028-12-31,live,"A Swedish company registry filing outside named incumbents and lock vendors shows revenue from consignment, pickup, or multi-shop rural restocking sold to unstaffed groceries"
+F1-61,K12,AI saving reaches cut,0.05,0.25,2028-12-31,proposed for dropping,"Measured AI savings on ordering or shrinkage reach 245,643 Swedish kronor at a half-size rural grocery shop"
+F1-62,K13,threshold,0.08,0.15,2028-12-31,live,"A peer-reviewed study or family-physician brief shows AI ambient documentation cuts a full-time direct primary care clinic's break-even patient panel by at least 50 patients, without outside income"
+F1-63,K13,second unlock,0.12,0.15,2028-12-31,live,A federal law or US Medicare rule lets a Medicare-opted-out physician receive Medicare pay for moonlighting without ending the opt-out
+F1-64,K13,named purchase,0.12,0.08,2028-12-31,live,"A solo medical practice opened after 1 Oct 2026 in a US town under 1,500 residents reports under 250 patients and membership fees as its sole clinical revenue"
+F1-65,K13,beneficiary holds rent,0.82,0.77,2028-12-31,live,The next Direct Primary Care Alliance survey or American Academy of Family Physicians brief still shows most clinics are physician-owned with physicians setting fees
+F1-66,K13,AI saving reaches cut,0.08,0.15,2028-12-31,proposed for dropping,"Measured AI savings reach $48,936 per direct primary care clinic, equivalent to lowering its rural break-even panel by 50 patients"
+F1-67,C01,threshold,0.1,0.25,2028-12-31,live,"A Department of Energy, NLR, or Berkeley Lab report puts US residential solar direct permitting, inspection, and interconnection costs at $100 or less for 5+ kilowatt DC systems"
+F1-68,C01,second unlock,0.22,0.33,2028-12-31,live,"California, Texas, or Florida enacts a law or utility rule allowing households to plug in a 600-to-800-watt solar device by registration alone, without a site permit or interconnection study"
+F1-69,C01,other,0.15,0.25,2028-12-31,live,"Berkeley Lab's Tracking the Sun report shows at least 10,000 residential solar systems under 2 kilowatts DC installed in a single US state in 2027 or 2028"
+F1-70,C01,beneficiary holds rent,0.18,0.4,2028-12-31,live,"An insurer or solar/pump warranty provider reports premium or warranty revenue covering plug-in solar devices or solar irrigation pumps, insuring the hardware or water rather than an AI model"
+F1-71,C04,threshold,0.2,0.7,2028-12-31,live,"DJI Agriculture or XAG lists an automated ground station on its China product page that refills spray tanks and swaps batteries without human help, priced at or below 44,999 yuan"
+F1-72,C04,second unlock,0.35,0.12,2028-12-31,live,DJI Agriculture or XAG lists an automated spray-refill and battery-swap ground station on its China product page at any price
+F1-73,C04,other,0.25,0.7,2028-12-31,live,"China's Ministry of Agriculture or National Agro-tech Extension and Service Centre publishes drone-spraying area on plots under 30 mu (2 hectares), describing spraying services bought by farmers or cooperatives"
+F1-74,C04,beneficiary holds rent,0.1,0.2,2028-12-31,live,A Chinese drone-spraying service that does not manufacture aircraft reports higher revenue from plots under 30 mu (2 hectares) than from larger plots
+F2-01,D02,threshold,0.34,0.39,2028-09-30,live,"A WMT or IWSLT translation paper reports a commercial two-way English–Spanish, Portuguese, or Indonesian speech system making at most one critical number error in over half of 20+ scored calls"
+F2-02,D02,second unlock,0.12,0.18,2028-12-31,live,"HiresLink, LatAm Scalers, or F5 Hiring Solutions states on its staffing page that computer-aided design drafters can be placed without a live English interview"
+F2-03,D02,named purchase,0.1,0.29,2028-12-31,live,"A named US or EU architecture, engineering, fabrication, or staffing firm publicly reports paying for unsigned production or shop drawings coordinated verbally via machine interpreting"
+F2-04,D02,beneficiary holds rent,0.08,0.44,2028-12-31,live,A named non-AI-vendor staffing firm publishes a monthly US dollar price to bill clients for a computer-aided design drafting seat requiring no live English interview
+F2-05,D03,threshold,0.25,0.44,2028-12-31,live,"A public staffing or buyer page posts Portuguese, Spanish, or Indonesian machine interpreting for US or EU software maintenance at $89.38 or less per audio-hour with no English-fluent account staff"
+F2-06,D03,second unlock,0.15,0.44,2028-12-31,live,"Revelo or F5 Hiring Solutions posts software development or maintenance from Brazil, Mexico, or Indonesia explicitly waiving any English interview, English fluency, or formal language-level requirement"
+F2-07,D03,named purchase,0.12,0.44,2028-12-31,live,"A non-AI-vendor source reports a named US or EU firm paying a named Brazilian, Mexican, or Indonesian shop to maintain existing software with no English-fluent person handling the account"
+F2-08,D03,beneficiary holds rent,0.09,0.77,2028-12-31,live,"On a US or EU existing-software maintenance deal using a non-English-fluent Brazilian, Mexican, or Indonesian shop, an Indian or Philippine staffing firm with an English-fluent account seat invoices the client"
+F2-09,D03,beneficiary holds rent,0.03,0.23,2028-12-31,live,"On a documented US or EU existing-software maintenance deal with a non-English-fluent Brazilian, Mexican, or Indonesian shop, that shop or an intermediary waiving English interviews or fluency invoices the client"
+F2-10,D04,threshold,0.16,0.1,2027-12-31,live,"A WMT or IWSLT translation paper shows a speech system matching task, price, and time on at least half of 30+ home-service calls at $14 or less per 10 minutes"
+F2-11,D04,second unlock,0.14,0.08,2028-12-31,live,"TaskRabbit, Thumbtack, Angi, or a licensed US insurer states that a scope and price agreed via a named machine interpreter are covered for unlicensed cleaning, grounds, or handyman work"
+F2-12,D04,named purchase,0.11,0.03,2028-12-31,live,"A public page or news report documents a household paying for an unlicensed cleaning, grounds, or handyman visit booked through a machine interpreter"
+F2-13,D04,beneficiary holds rent,0.72,0.67,2028-12-31,live,"LanguageLine, TaskRabbit, and Thumbtack still post only per-minute human interpreting for household contractor calls, with none listing a machine-speech dispatch fee"
+F2-14,D04,beneficiary holds rent,0.08,,2028-12-31,dropped,"A sole trader with no English marketing line advertises unlicensed cleaning, grounds, or handyman visits to English-speaking households"
+F2-15,D04,beneficiary holds rent,0.18,0.08,2028-12-31,live,"LanguageLine, TaskRabbit, or Thumbtack posts a US dollar fee for machine or AI interpreting on a cleaning, grounds, handyman, or contractor visit"
+F2-16,D05,threshold,0.25,0.36,2028-12-31,live,A non-vendor study of at least 20 two-way English–Spanish or English–Portuguese maintenance calls finds a bilingual reviewer confirming the date and next step preserved in at least 80% of calls
+F2-17,D05,second unlock,0.15,0.36,2028-12-31,live,"A public job ad or service page offers US maintenance coordination or tenant-call handling from Brazil, Mexico, Indonesia, or Thailand without requiring an English audio sample or advanced (C1) English"
+F2-18,D05,named purchase,0.12,0.77,2028-12-31,live,"A press release, non-vendor case study, or public contract names a US property firm or landlord paying for maintenance coordination performed from Brazil, Mexico, Indonesia, or Thailand"
+F2-19,D05,beneficiary holds rent,0.08,0.77,2028-12-31,live,"On a US landlord or property-firm contract for maintenance coordination from Brazil, Mexico, Indonesia, or Thailand, the firm invoicing or getting paid is based in one of those four countries"
+F2-20,D05,beneficiary holds rent,0.4,0.77,2028-12-31,live,"Every monitored Revaya or Inside Out machine-interpreted US maintenance-coordination offer (at least one found) names a Philippine, US, or interpreting-platform seller, none based in Brazil, Mexico, Indonesia, or Thailand"
+F2-21,D10,threshold,0.07,0.015,2028-12-31,live,"The lower of YouWish's or Microcosmetics' full water-based cosmetic safety bundle (assessment, microbiology, challenge, and stability) for one fresh formula costs €136.70 or less excluding VAT"
+F2-22,D10,second unlock,0.06,0.015,2028-12-31,live,An EU Official Journal act waives preservation challenge testing for water-based cosmetics or lets one challenge test cover a formula family across multiple responsible persons
+F2-23,D10,named purchase,0.04,0.015,2028-12-31,live,A non-laboratory retail page sells a water-based cosmetic with a challenge-test or cosmetic safety-report date from Feb 2027 onward for a first batch of 10 units or fewer
+F2-24,D10,beneficiary holds rent,0.86,0.75,2028-12-31,live,"The lower excluding-VAT price between YouWish's and Microcosmetics' full water-based cosmetic safety bundles is still posted by a testing laboratory or safety-assessor consultancy, not a maker or automated tool"
+F2-25,D11,threshold,0.16,0.23,2028-12-31,live,A firm outside the train's original manufacturer and maintenance entity passes a Deutsche Bahn Group 1 or 2 high-safety metal rail-spare additive or welding exam within 60 days
+F2-26,D11,second unlock,0.12,0.08,2028-12-31,live,Updated Deutsche Bahn 3D-printing rules state that a new metal spare made with an already-qualified material and process no longer needs a new additive-manufacturing or welding exam
+F2-27,D11,named purchase,0.18,0.08,2028-12-31,live,"A firm outside the original manufacturer and maintenance entity delivers a Group 1 or 2 high-safety metal rail spare under its own EN 15085, DVS 1624, or ISO/ASTM 52920 certificate"
+F2-28,D11,beneficiary holds rent,0.88,0.92,2028-12-31,live,Deutsche Bahn's latest press release on 3D-printed spare parts reports a euro saving credited solely to Deutsche Bahn or its subsidiaries
+F2-29,D12,threshold,0.25,0.75,2028-12-31,live,"BSI Group The Netherlands publishes a small-enterprise medical-device technical-documentation assessment fee at or below €3,024 per day (75% of its 2026 rate)"
+F2-30,D12,second unlock,0.35,0.75,2028-12-31,live,EU legislation from procedure 2025/0404(COD) is published and in force requiring at least a 25% medical-device notified-body fee reduction for small enterprises
+F2-31,D12,named purchase,0.2,0.12,2028-12-31,live,A MedTech Europe survey or European Commission staff document reports at least one medical device slated for discontinuation was placed on the EU market and supplied to a health institution
+F2-32,D12,beneficiary holds rent,0.55,0.7,2028-12-31,live,"BSI's EU medical-device technical-documentation assessment day rate remains at or above its 2026 nominal rate of €4,032"
+F2-33,D13,threshold,0.08,0.05,2028-12-31,live,FCMtesting's published minimum price for a full EU food-contact testing and documentation package falls to €135 or less excluding VAT
+F2-34,D13,second unlock,0.12,0.1,2028-12-31,live,An EU Official Journal regulation lets finished plastic food-contact articles enter the market without new migration testing when the raw-material supplier's declaration covers composition and intended use
+F2-35,D13,named purchase,0.1,0.12,2028-12-31,live,An EU food-safety annual report or laboratory page names a food-contact buyer whose supplier lacked an upstream declaration and obtained a lab migration report before selling
+F2-36,D13,beneficiary holds rent,0.82,0.8,2028-12-31,live,"FCMtesting or Measurlabs still posts a euro laboratory or broker fee for EU food-contact migration testing, with no monitored site naming small-batch makers as setting or receiving that fee"
+F2-37,D14,threshold,0.05,0.02,2028-12-31,live,"An ISO/IEC 17025 accredited laboratory posts a combined EN 71-1, 71-2, and 71-3 EU toy-safety test price of €181.31 or less excluding VAT for one single-material non-electric toy"
+F2-38,D14,second unlock,0.04,0.12,2028-12-31,live,"An EU Official Journal act amending EU toy-safety law lets a non-laboratory result replace EN 71-1, 71-2, or 71-3 testing for placing a non-electric toy on the EU market"
+F2-39,D14,named purchase,0.03,0.02,2028-12-31,live,"A seller reports selling a non-electric toy first offered from Feb 2027 to a named household or retailer, showing combined EN 71-1/2/3 testing at €181.31 or less excluding VAT"
+F2-40,D14,beneficiary holds rent,0.05,0.33,2028-12-31,live,"A laboratory annual report or EU market-surveillance report discloses EN 71 toy-testing revenue from short-run, one-off, small-batch, or single-product runs earned by the laboratory rather than a small maker"
+F2-41,D16,threshold,0.06,0.11,2028-12-31,live,CASS Industries' single-sample electromagnetic compatibility test price for a mains-powered device falls to £236 or less
+F2-42,D16,second unlock,0.07,0.43,2028-12-31,live,UK or EU electromagnetic compatibility standards lists add a standard allowing active non-radio electrical equipment to prove emissions compliance without physical measurement
+F2-43,D16,named purchase,0.35,0.1,2028-12-31,live,"A single-product brand sells one non-radio battery or mains electrical appliance publicly, citing an electromagnetic compatibility test report dated after 17 Oct 2026"
+F2-44,D16,beneficiary holds rent,0.82,0.77,2028-12-31,live,A testing laboratory still posts and charges a fixed fee for a single-sample non-radio electromagnetic compatibility test
+F2-45,D17,threshold,0.08,0.12,2028-12-31,live,"An EU-listed medical-device notified body publishes a maximum technical-documentation assessment fee of €9,600 or less for one Class IIa device"
+F2-46,D17,second unlock,0.1,0.15,2028-12-31,live,European Commission medical-device guidance dated after 17 Oct 2026 allows patient-matched devices within a validated design envelope to use the custom-made device pathway (Annex XIII)
+F2-47,D17,named purchase,0.12,0.04,2028-12-31,live,An EU hospital or regulator records buying a patient-matched cutting guide or plate from a non-implant-manufacturer seller under a standard EU medical-device certificate issued from Feb 2027
+F2-48,D17,beneficiary holds rent,0.78,0.7,2028-12-31,live,"BSI's EU medical-device assessment day rate stays at least €4,032 or Kiwa's Class IIa minimum stays at least €9,600, while EU guidance still excludes patient-matched devices from custom-made Annex XIII"
+F2-49,D18,threshold,0.12,0.2,2028-12-31,live,"DNV, Lloyd's Register, American Bureau of Shipping, Bureau Veritas, or ClassNK publishes a class-acceptance fee up to $18,000 per part for a reverse-engineered metal ship component, excluding fabrication and travel"
+F2-50,D18,second unlock,0.12,0.15,2028-12-31,live,"International Association of Classification Societies Recommendation 186, DNV, Lloyd's Register, or American Bureau of Shipping rules allow 3D-printing a classed part from a scan without designer or original manufacturer agreement"
+F2-51,D18,named purchase,0.08,0.17,2028-12-31,live,"A named ship manager fits a classed commercial ship with a class-accepted metal part scanned due to a missing original manufacturer drawing, bought outside the original manufacturer and shipyard"
+F2-52,D18,beneficiary holds rent,0.4,0.7,2028-12-31,live,"A public price list or class certificate names Wilhelmsen, Pelagus, Ivaldi, or the original manufacturer as selling a 3D-printed metal component fitted or offered for a classed commercial ship"
+F2-53,Q01,threshold,0.1,0.36,2028-06-30,live,A WMT translation or American Translators Association report gives Call2Me's English–Spanish or English–Portuguese phone interpreter median lag up to 8 seconds and at least 75% content or professional-interpreter median similarity
+F3-01,G01,second unlock,0.12,0.3,2028-12-31,live,"Insureon, Hiscox, ICB Global, or Upwork lets US firms under 50 staff or $250,000 revenue claim on non-audit bookkeeping errors by Brazilian, Mexican, Indonesian, or Thai bookkeepers without US-client history"
+F3-02,G01,named purchase,0.08,0.3,2028-12-31,live,"A US firm under 50 staff or $250,000 revenue pays a Brazilian, Mexican, Indonesian, or Thai bookkeeper without US-client history for non-audit monthly bookkeeping, citing files, insurance, or Upwork protection"
+F3-03,G01,other,0.4,0.3,2028-12-31,live,"A named US firm under 50 staff or $250,000 revenue pays a Brazilian, Mexican, Indonesian, or Thai practice without prior US clients for a month of non-audit bookkeeping"
+F3-04,G01,beneficiary holds rent,0.12,0.15,2028-12-31,live,"A small US firm hiring a Brazilian, Mexican, Indonesian, or Thai practice without US-client history for monthly non-audit bookkeeping pays that practice directly"
+F3-05,G01,beneficiary holds rent,0.22,0.7,2028-12-31,live,"A small US firm hiring a Brazilian, Mexican, Indonesian, or Thai practice without US-client history for non-audit bookkeeping pays Pilot, Bench, a US platform, staffing firm, or delivery center"
+F3-06,G02,threshold,0.16,0.15,2028-12-31,live,"Insureon, Xometry, or SendCutSend posts an annual US dollar premium for drafters in Mexico, Brazil, Indonesia, or Thailand to insure unsigned manufacturing-drawing errors, with US or EU claims allowed"
+F3-07,G02,second unlock,0.1,0.15,2028-12-31,live,Xometry's customer agreement or SendCutSend's terms stop placing sole design-correctness liability on the customer or designer and name a party paying for drawing errors
+F3-08,G02,named purchase,0.3,0.4,2028-06-30,live,"A page dated after 25 Oct 2026 names a machine shop receiving a physical part made from an internal manufacturing drawing supplied from Brazil, Mexico, Indonesia, or Thailand"
+F3-09,G02,beneficiary holds rent,0.12,0.2,2028-12-31,live,"Xometry or SendCutSend posts a separate US dollar fee for guaranteeing customer drawing accuracy, with no public price showing it paid to a drafter in Brazil, Mexico, Indonesia, or Thailand"
+F3-10,G03,threshold,0.2,0.25,2028-12-31,live,"A tracked equipment marketplace or warranty page prices a mechanical-failure warranty for a used construction machine at 5% or less of sale price, available for non-dealer sellers"
+F3-11,G03,second unlock,0.15,0.25,2028-12-31,live,A tracked equipment warranty page states that covered repairs on a used construction machine may use a non-dealer shop or that the warranty covers non-dealer sales
+F3-12,G03,named purchase,0.15,0.44,2028-12-31,live,A tracked industry source or filing reports a used construction machine bought from a non-dealer seller with a separate priced mechanical-failure warranty
+F3-13,G03,beneficiary holds rent,0.86,0.44,2028-12-31,live,Bobcat's used-warranty page or Caterpillar's used Equipment Protection Plan terms still state that an authorized dealer honors or completes covered repairs
+F3-14,G04,second unlock,0.12,0.19,2028-12-31,live,"Business of Fashion, Fabbaloo, or 3Dnatives reports a listed lattice shoe whose geometry was AI-generated, passed Zellerfeld's mesh check, and had zero human computer-aided design authoring or repair"
+F3-15,G04,other,0.3,0.03,2028-12-31,live,"Trade press reports a designer outside Nike, Adidas, Louis Vuitton, Moncler, Havaianas, Heron Preston, and Zellerfeld selling over 25 pairs of one Zellerfeld-printed style at or above Zellerfeld's sneaker floor"
+F3-16,G04,named purchase,0.62,0.7,2027-12-31,live,"Trade press names a designer outside Nike, Adidas, Louis Vuitton, Moncler, Havaianas, Heron Preston, and Zellerfeld and reports a consumer paying for that designer's Zellerfeld-printed lattice shoe"
+F3-17,G04,beneficiary holds rent,0.66,0.6,2028-12-31,live,"Trade press articles dated from Feb 2027 still state that Zellerfeld both owns the 3D printers and sets the retail price floor, rather than independent designers"
+F3-18,G05,threshold,0.12,0.08,2028-12-31,live,"A non-vendor source reports an AI model scoring at least 80% on HWE-Bench, a circuit-design test, or on a schematic test of 300+ tasks, with no human redraw"
+F3-19,G05,second unlock,0.08,0.1,2028-12-31,live,Compatible Electronics' cost guide lists a low-end price of $500 or less for US Federal Communications Commission Part 15B Class B self-declaration compliance testing
+F3-20,G05,named purchase,0.04,0.03,2028-12-31,live,A non-vendor page dated from Feb 2027 names a customer receiving a commercially fabricated printed circuit board whose schematic an AI model generated with no customer schematic or human redraw
+F3-21,G05,beneficiary holds rent,0.09,0.041,2028-12-31,live,Shenzhen JLC Technology Group's website or 2027–2028 periodic filings state that buyers who are neither hardware engineers nor printed circuit board designers are a source of board orders
+F3-22,G06,second unlock,0.18,0.055,2028-12-31,live,Salt Lake City Code 5.08.095 allows police dispatch to intrusion alarms on audio or video evidence and no longer requires a private security guard responder
+F3-23,G06,other,0.78,0.85,2028-12-31,live,Salt Lake City's police resources page still states that a private security guard should respond to a burglar alarm
+F3-24,G06,named purchase,0.06,0.055,2028-12-31,live,"Salt Lake City no longer requires a private guard before police are sent to burglar alarms, and a report from Feb 2027 or later shows police sent to a commercial site (not a firearms dealer) on audio or video evidence alone"
+F3-25,G06,beneficiary holds rent,0.75,0.85,2028-12-31,live,The UK National Security Inspectorate's BS 8418 page still requires a Unique Reference Number and a UK-accredited certified installer for video alarm systems to qualify for police response
+F3-26,I02,threshold,0.16,0.49,2028-12-31,live,An independent test of at least 20 non-template parts shows AI-generated cutting files cut by a named fabrication bureau with no human redraw achieving at least 80% acceptance
+F3-27,I02,second unlock,0.2,0.03,2028-12-31,live,SendCutSend or Ponoko states on its website that a sketch or plain-language description of a non-template part is priced and cut with no human design fee
+F3-28,I02,named purchase,0.1,0.03,2028-12-31,live,A non-vendor public page names a seller of a customer-bought bracket or flat furniture blank who had no computer-aided design file and did not hire a designer
+F3-29,I02,beneficiary holds rent,0.74,0.7,2028-12-31,live,"SendCutSend or Ponoko is still paid directly to cut sheet parts, with no public record of buyers paying an AI design-file vendor for the physical part itself"
+F3-30,I04,threshold,0.16,0.337,2028-12-31,live,"JePPIX prices VLC's standard-cell photonic layout at €1,000 or less excluding VAT, or Europractice, Cornerstone, AIM, or JePPIX reports a foundry accepting an AI-authored shared-wafer layout with no human edits"
+F3-31,I04,second unlock,0.42,0.25,2028-12-31,live,"JePPIX, Europractice, AIM, or Bright publishes a standalone price for fiber-pigtailing or wirebonding one shared-wafer photonic die, excluding circuit design"
+F3-32,I04,named purchase,0.28,0.67,2028-12-31,live,"A public page names a medical-device or internet-of-things company buying a shared-wafer or design-house photonic chip cell whose customer buys a sensor, instrument, or lidar unit"
+F3-33,I04,beneficiary holds rent,0.74,0.8,2028-12-31,live,"JePPIX's design-services page still prices VLC standard cell, Epiphany standard chip service, or Bright custom design at €5,000 or more excluding VAT"

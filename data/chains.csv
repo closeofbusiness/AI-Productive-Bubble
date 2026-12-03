@@ -1,62 +1,62 @@
-id,round,business_idea,industry,verdict
-K01,1,One-person multinational,Wholesale and retail,passes
-K02,1,Infill housing,Construction,passes
-K03,1,Batch-of-one parts,"Made-to-order parts, moulding and repair of machinery",passes
-K04,1,Physical-goods micro-brands,Light consumer goods,passes
-K05,1,Services exports,"Professional, scientific, technical",passes
-K06,1,Unstaffed shops,Wholesale and retail,passes
-K07,1,Small clinics,Health and social care,passes
-K08,1,Land titles,Finance and insurance,passes
-K09,1,Regulated goods across borders,Chemicals and pharmaceuticals,passes
-K10,1,Power overbuild,Process materials and fuels,passes
-K11,1,Legacy part → CAD,"Made-to-order parts, moulding and repair of machinery",passes
-K12,1,Shops below today's catchment,Wholesale and retail,passes
-K13,1,Direct primary care below today's panel,Health and social care,passes
-C01,2,Sub-scale solar,Energy supply,passes
-C02,2,Batteries for clinics and shops,Energy supply,fails
-C03,2,UPI and Pix stall books,Wholesale and retail,fails
-C04,2,Small-plot drone spraying,"Agriculture, forestry, fishing",passes
-C05,2,Herd and seed genetics,"Agriculture, forestry, fishing",fails
-D01,3,Unsigned bookkeeping by speech,"Professional, scientific, technical",fails
-D02,3,Unsigned production drawings,"Professional, scientific, technical",passes
-D03,3,Maintenance of existing software,"Telecoms, IT and information services",passes
-D04,3,"Unlicensed field visit (cleaner, handyman)",Administrative and support,passes
-D05,3,Landlord maintenance coordination,Real estate,passes
-D06,3,Spray or seed off a free scene,"Professional, scientific, technical",fails
-D07,3,Floor plan from a cheap scan,"Professional, scientific, technical",fails
-D08,3,Private one-machine sale,"Machinery, equipment, vehicles and devices",fails
-D09,3,Stall shelf count,Wholesale and retail,fails
-D10,3,First water-based EU cosmetic,Chemicals and pharmaceuticals,passes
-D11,3,Rail spare by a non-OEM bureau,"Machinery, equipment, vehicles and devices",passes
-D12,3,Next device part number,"Machinery, equipment, vehicles and devices",passes
-D13,3,Food-contact kitchenware import,Wholesale and retail,passes
-D14,3,"Non-electric toy, one design",Light consumer goods,passes
-D15,3,UK reaction-to-fire SKU,Process materials and fuels,fails
-D16,3,Non-radio electrical SKU,"Machinery, equipment, vehicles and devices",passes
-D17,3,Patient-matched devices,"Machinery, equipment, vehicles and devices",passes
-D18,3,Marine replacement part,"Machinery, equipment, vehicles and devices",passes
-G01,4,"Unsigned bookkeeping, at the buyer's screen","Professional, scientific, technical",passes
-G02,4,Unsigned internal drawings,"Professional, scientific, technical",passes
-G03,4,Used-machine private sale,"Machinery, equipment, vehicles and devices",passes
-G04,4,Printed lattice footwear,Light consumer goods,passes
-G05,4,Circuit boards for non-designers,"Machinery, equipment, vehicles and devices",passes
-G06,4,Security posts,Administrative and support,passes
-G07,4,GST threshold micro-sellers,Wholesale and retail,fails
-I01,5,Aluminium bridge moulds,"Made-to-order parts, moulding and repair of machinery",fails
-I02,5,Laser-cut sheet parts,"Made-to-order parts, moulding and repair of machinery",passes
-I03,5,Printed prosthetic sockets,"Machinery, equipment, vehicles and devices",fails
-I04,5,Photonic multi-project-wafer cell,"Machinery, equipment, vehicles and devices",passes
-I05,5,Digital or product chip on a shuttle,"Machinery, equipment, vehicles and devices",fails
-I06,5,Enclosures,"Machinery, equipment, vehicles and devices",fails
-I07,5,Functional gene from Twist,"Food, beverages, tobacco",fails
-I08,5,Crown CAD,"Machinery, equipment, vehicles and devices",fails
-I09,5,Cosmetic master batch,Chemicals and pharmaceuticals,fails
-N01,6,"Commercial miniature sculpt, small tabletop brands",Light consumer goods,fails
-N02,6,Organic jewellery CAD,Light consumer goods,fails
-N03,6,"One-wall, one-beam structural pack",Construction,fails
-N04,6,Osteotomy guide made in-house by a hospital,"Machinery, equipment, vehicles and devices",fails
-N05,6,Graded pattern for a new style,Light consumer goods,fails
-N06,6,Sand mould and gating file,Process materials and fuels,fails
-N07,6,Off-catalogue small-boat hull,"Machinery, equipment, vehicles and devices",fails
-N08,6,"EV conversion, vehicle with no design","Machinery, equipment, vehicles and devices",fails
-N09,6,Bespoke titanium crank or dropout,"Machinery, equipment, vehicles and devices",fails
+id,round,business_idea,industry,verdict,new_customer,note
+K01,1,One-person multinational,Wholesale and retail,passes,A seller with under $1M in sales adding one more country,The law moved the wrong way: the US ended its duty exemption for parcels under $800. Whether AI saves enough to matter is unclear.
+K02,1,Infill housing,Construction,passes,California lot splits that still do not complete (25 completed of 6.1M eligible parcels to end-2023),"California's Senate Bill 9 opened the legal path, but cash for utilities and fees holds projects back and exceeds the $6–12k design quote."
+K03,1,Batch-of-one parts,"Made-to-order parts, moulding and repair of machinery",passes,A buyer of a quantity-1 metal spare who is neither the original manufacturer nor the operator,"3D printing removed the tooling minimum. An AI tool, not a language model, saves $38.56 a part in programming; the saving needed is unclear."
+K04,1,Physical-goods micro-brands,Light consumer goods,passes,A label below the 100–150-pair minimum,Offshore suppliers and social media distribution opened the way. Tooling holds back smaller runs: cutting the design fee to zero saves €1 a pair on 500 pairs.
+K05,1,Services exports,"Professional, scientific, technical",passes,A small non-English practice selling to a small US or EU firm with no English sales seat,"Spoken translation already costs less than the $37.50 an hour threshold: $2.04 by API, from $18 as a phone service. Quality on a business call and buyer trust now hold these practices back."
+K06,1,Unstaffed shops,Wholesale and retail,passes,"A village that has lost its grocery, such as Evansville (population 632) or Veckholm","App locks, BankID digital identity and self-scan tills opened the way. AI has not yet done the work."
+K07,1,Small clinics,Health and social care,passes,A small clinic below about 140–300 patients with no insurance claims,"Dropping insurance billing removed billing overhead, but patient volume against physician costs holds clinics back: at $85 monthly, 250 members leave $24,613 short."
+K08,1,Land titles,Finance and insurance,passes,"Land-card holders who still cannot borrow, with 11,147 loans on 27.2M cards (0.04%)","A statutory fee cut helped, but bank remedies still hold lending back and AI's contribution remains unclear."
+K09,1,Regulated goods across borders,Chemicals and pharmaceuticals,passes,A first EU cosmetics formula whose order of about 124 units cannot carry a full file,"Reused tests and free portals helped, while paperwork is 24% of the minimum cost and €119 in savings is still needed."
+K10,1,Power overbuild,Process materials and fuels,passes,A new US smelter needing firm power at $40 per megawatt-hour or less for 20 years,"Average industrial power costs $57.70 per megawatt-hour more than the target, and AI data centres bid for the same grid connections."
+K11,1,Legacy part → CAD,"Made-to-order parts, moulding and repair of machinery",passes,A buyer who is not the original manufacturer seeking a worn part with no drawing,"Printing opened part production, but certification still holds sales back, and vendor claims of cutting models from about $1,500 to about $10 lack third-party tolerance proof."
+K12,1,Shops below today's catchment,Wholesale and retail,passes,A settlement under about 350 residents,"App locks opened the first such shops. Visits, coolers and premises hold back smaller places; free thinking work would close at most 9.4% of the gap."
+K13,1,Direct primary care below today's panel,Health and social care,passes,"A solo direct primary care practice under 250 patients in a place under 1,500 residents","Dropping insurance billing opened direct primary care, but physician time still holds smaller practices back because AI notes save only 0.6–3.9 patients against a 50-patient step."
+C01,2,Sub-scale solar,Energy supply,passes,One-roof or one-pump solar arrays that cannot carry a design and interconnection file,"Solar modules got cheap and some permits were templated. Statutory site files, water, cash and site visits still hold back small arrays; thinking work is about 2.2%."
+C02,2,Batteries for clinics and shops,Energy supply,fails,"Sub-Saharan health facilities lacking reliable power (at least 25,000 unpowered) and shops up to 10 kilowatts","Zeroing the study fee brings in no buyers because clinics lack audits, cash, and maintenance budgets, while small shops already have templates and fast-track approval."
+C03,2,UPI and Pix stall books,Wholesale and retail,fails,Stalls under India's ₹40 lakh Goods and Services Tax goods exemption,"Tax law requires supplier registration for buyers' tax credits, ending the exemption, and merchants would merely be buying a billing or filing service."
+C04,2,Small-plot drone spraying,"Agriculture, forestry, fishing",passes,"Small plots of 10 mu (0.67 hectare) or less, 210 million households, and Indian holdings under 2 hectares","Physical attendance holds spraying back, as refilling liquid, swapping batteries, and travelling between plots takes 47–52% of cycle time versus at most 10.37% for route planning."
+C05,2,Herd and seed genetics,"Agriculture, forestry, fishing",fails,"342,100 US beef farms under 20 cows and growers of 101 targeted African orphan crops","The missing product is a breeding decision itself, while field data, animals, and years outweigh a USD 30 test (4.3% of USD 691 cow operating cost)."
+D01,3,Unsigned bookkeeping by speech,"Professional, scientific, technical",fails,A bookkeeping practice that fails a buyer's English test,"Even with cheap call translation, buyers still screen out practices that lack unassisted English skills and a US client track record."
+D02,3,Unsigned production drawings,"Professional, scientific, technical",passes,A drafter who fails only the live English interview,"Call translation already costs $0.25–0.33 a minute versus $3.95 for a human, so accuracy of meaning on live calls now holds these drafters back."
+D03,3,Maintenance of existing software,"Telecoms, IT and information services",passes,"A Brazil, Mexico, or Indonesia software shop, smaller than an Indian hub, failing the English interview","Translation list prices fell 99.1% below human rates, leaving accurate meaning on live incident calls as what holds these shops back while tickets are already written."
+D04,3,"Unlicensed field visit (cleaner, handyman)",Administrative and support,passes,A sole cleaner or handyman in a US metro area with no English speaker on the job,"Translation costs $0.034 a minute, but scoping-call quality still holds workers back, and language sits fifth behind four higher obstacles."
+D05,3,Landlord maintenance coordination,Real estate,passes,"A maintenance coordinator in Mexico, Brazil, or Indonesia who fails the English audio screen","Purchased call translation is 91.6% cheaper than human rates, but accurate meaning on live calls still holds coordinators back even with rent and lease duties removed."
+D06,3,Spray or seed off a free scene,"Professional, scientific, technical",fails,Owners of plots under 80 acres,The product being sold is advice itself rather than a separate non-AI good or service.
+D07,3,Floor plan from a cheap scan,"Professional, scientific, technical",fails,Small sites needing a floor plan,"The customer is buying the floor plan itself, and the property listing firm is only doing its existing job."
+D08,3,Private one-machine sale,"Machinery, equipment, vehicles and devices",fails,A remote buyer in a private single-machine sale,"The $295–395 inspection report is not the obstacle; on-site presence, physical transport, and liability hold the sale back instead."
+D09,3,Stall shelf count,Wholesale and retail,fails,A smaller stall,"Lack of cash and a van, rather than shelf-counting work, holds smaller stalls back."
+D10,3,First water-based EU cosmetic,Chemicals and pharmaceuticals,passes,A ten-unit maker of a first water-based EU cosmetic with no factory file,"Mandatory laboratory sample testing holds makers back, while AI only drafts the €532 safety report without covering lab work."
+D11,3,Rail spare by a non-OEM bureau,"Machinery, equipment, vehicles and devices",passes,"A non-original-manufacturer additive-printing bureau with process approval, shut out on one new high-safety rail part","The railway's per-part approval holds bureaus back, while cheap $10 scan-to-file conversions (down from $1,500) are not accurate enough for critical dimensions."
+D12,3,Next device part number,"Machinery, equipment, vehicles and devices",passes,A certified device maker that does not file one more part number,"Clinical evidence costs €125k–1.5M per package (about €500k for a mid-risk device investigation), dwarfing AI report drafting at $7,750 versus €20k+ for a human."
+D13,3,Food-contact kitchenware import,Wholesale and retail,passes,A single-consignment importer of food-contact kitchenware with no supplier declaration,"Chemical migration testing required per article and consignment holds importers back, with €0 in priced AI savings."
+D14,3,"Non-electric toy, one design",Light consumer goods,passes,A one-design EU non-electric toy maker with no European EN 71 safety report,"Accredited physical sample testing holds makers back ahead of paperwork, which ranks third, with €0 in priced AI savings."
+D15,3,UK reaction-to-fire SKU,Process materials and fuels,fails,,"No excluded entrant was found, because fire-door makers are held back by fire-resistance testing rather than paperwork."
+D16,3,Non-radio electrical SKU,"Machinery, equipment, vehicles and devices",passes,"A first seller of a non-radio electrical product who will not self-declare without a £3,800 report","EU and UK law allow self-declaration, but liability and presumed conformity still hold sellers to electromagnetic compatibility reports, with £0 in priced AI savings."
+D17,3,Patient-matched devices,"Machinery, equipment, vehicles and devices",passes,A seller other than the original manufacturer offering one patient-matched plate or guide,Certifying the range of allowed designs holds sellers back. AI has cut 44% of one summarising step at one existing maker.
+D18,3,Marine replacement part,"Machinery, equipment, vehicles and devices",passes,A classification-society-approved additive-manufacturing works that is neither the original manufacturer nor a shipyard,"The original manufacturer's agreement comes first, then approval of the works and witnessed testing. No AI saving has been priced."
+G01,4,"Unsigned bookkeeping, at the buyer's screen","Professional, scientific, technical",passes,"A Brazil, Mexico, Indonesia, or Thailand bookkeeping practice with no US client record targeting small US firms","US buyers' screening for local track record and legal venue holds these practices back, while Pilot's $99 monthly AI close only serves an incumbent's existing job."
+G02,4,Unsigned internal drawings,"Professional, scientific, technical",passes,A drafter without a track record a small US machine shop can sue on,"Lack of legal venue and a collectable drawing warranty holds drafters back ahead of the drawing file itself, with AI tested on geometry only."
+G03,4,Used-machine private sale,"Machinery, equipment, vehicles and devices",passes,A cash buyer of one non-dealer construction machine requiring a named payor for covered failure,"No warranty provider backs private failure risk, and though escrow costs $1,200 and remote write-ups cost $99 versus $500–700 field checks, no payor accepts them."
+G04,4,Printed lattice footwear,Light consumer goods,passes,A new footwear label below the 100–150-pair colourway minimum with no printer-ready lattice file,"3D printers removed the mould requirement, but producing a printer-accepted lattice file and achieving sell-through still hold labels back, with no measured AI cost cut."
+G05,4,Circuit boards for non-designers,"Machinery, equipment, vehicles and devices",passes,An entrant who cannot draw a circuit-board schematic,"Pooled panels removed minimum orders, but drawing the schematic holds entrants back—the best AI scores 8.15% against about 80% needed—with electromagnetic compatibility testing beneath it."
+G06,4,Security posts,Administrative and support,passes,A Salt Lake City alarm user receiving no police dispatch until a private guard confirms a crime,"The city's verified-response ordinance holds users back, not clip labelling at about $0.82 a camera-month, while video and monitoring already cut guard hours elsewhere."
+G07,4,GST threshold micro-sellers,Wholesale and retail,fails,Exclusive intra-state goods suppliers just under ₹40 lakh whose buyers need input-tax credit,"Tax law's section 16 input-tax credit rule, rather than tax-return filing costs, keeps these unregistered suppliers shut out."
+I01,5,Aluminium bridge moulds,"Made-to-order parts, moulding and repair of machinery",fails,Sketch-only buyers of one custom housing,"Human design files are already posted at $500–2,000, so the $1,495 mould—plus product evaluation and liability for sold electrical housings—is the real obstacle."
+I02,5,Laser-cut sheet parts,"Made-to-order parts, moulding and repair of machinery",passes,"An off-template, sketch-only buyer of laser-cut sheet parts","Getting a cutter-accepted design file without paying a human designer $75–200 holds off-template buyers back, and the vendor's free AI builder is unmeasured."
+I03,5,Printed prosthetic sockets,"Machinery, equipment, vehicles and devices",fails,,"Clinicians already use free modification software, and licensing plus fitting visits remain the obstacle, so removing the design file brings in no one without a prosthetist."
+I04,5,Photonic multi-project-wafer cell,"Machinery, equipment, vehicles and devices",passes,"A non-photonics firm affording a €6,700 half block, unable to code layouts or pay €5,500 for design","Paying €5,500 for a design house or coding photonic layouts holds these uncounted firms back, while current AI achieves only 47% end-to-end accuracy."
+I05,5,Digital or product chip on a shuttle,"Machinery, equipment, vehicles and devices",fails,Toy chip tiles or 100-part custom product chips on a shared wafer shuttle,"Non-AI tools already cover toy tiles, while product chips fail on economics ($149.50 per part versus about $1 for a catalogue microcontroller), a 100-part cap, and qualification."
+I06,5,Enclosures,"Machinery, equipment, vehicles and devices",fails,One-person electronics makers,Free templates and a $25 human design file already give one-person electronics makers access to enclosures.
+I07,5,Functional gene from Twist,"Food, beverages, tobacco",fails,Food and materials makers,"Free tools and competitions already provide gene designs, no newly designed food product is on sale, and designed reagents fall outside scope."
+I08,5,Crown CAD,"Machinery, equipment, vehicles and devices",fails,A dental lab or clinic that mills crowns without employing a designer,"Buyers already have $5 human files, $89 finished crowns, and built-in milling software proposals, making $1.99–2.99 AI files purely cost-cutting for existing buyers."
+I09,5,Cosmetic master batch,Chemicals and pharmaceuticals,fails,A cosmetic brand wanting its own formula,"Chemists already sell formulas and fillers offer 500-unit house formulas, while safety challenge tests and human assessors remain the true obstacles."
+N01,6,"Commercial miniature sculpt, small tabletop brands",Light consumer goods,fails,Small tabletop brands needing a commercial miniature sculpt,"Human commercial sculpts already sell from $250 (or £400 with copy rights), a small share of an average $45,094 tabletop campaign, with no shut-out brands counted."
+N02,6,Organic jewellery CAD,Light consumer goods,fails,,"The design file is not a large cost once metal is included in the order, and posted human sculpting services already cover it."
+N03,6,"One-wall, one-beam structural pack",Construction,fails,"A non-engineer household able to pay for a one-wall, one-beam opening","Households able to afford the work can already buy a pack from £300, no excluded count exists, and regulation 11F plus engineer liability govern design."
+N04,6,Osteotomy guide made in-house by a hospital,"Machinery, equipment, vehicles and devices",fails,A hospital seeking to make a patient-specific osteotomy guide in-house,"Vendors already sell the guide, and EU Medical Device Regulation in-house rules do not allow making it in-house merely to beat the vendor's price."
+N05,6,Graded pattern for a new style,Light consumer goods,fails,A label needing a graded garment pattern for a new style,"Posted human pattern services and one-piece sewing already give labels market access, while standard library styles rely on existing templates."
+N06,6,Sand mould and gating file,Process materials and fuels,fails,,Sand-printing foundries already include the gating design inside their production quote.
+N07,6,Off-catalogue small-boat hull,"Machinery, equipment, vehicles and devices",fails,A small-boat builder wanting an off-catalogue hull,"Stock plans (300+ Glen-L models; de Villiers NZD 4,400–5,100 with machining files) and custom fees already serve builders, and the file is a small share."
+N08,6,"EV conversion, vehicle with no design","Machinery, equipment, vehicles and devices",fails,,"Conversion kits already cover listed vehicles, unlisted vehicles are uncounted, and the battery quote alone exceeds the $15k minimum design fee."
+N09,6,Bespoke titanium crank or dropout,"Machinery, equipment, vehicles and devices",fails,,"The design file is 0.28 of a printed crank pair, is already included in a $575 dropout pair, and custom lengths or angles adjust existing parts."
