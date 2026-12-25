@@ -10,6 +10,6 @@ class,blocker,ai_can_do_the_work,removed_by_ai,removed_elsewhere_by
 5,Tooling or minimum order,no,0,3D printing; small-batch supply
 7,Statute or licence,no,0,New statutes
 8,Too few customers nearby,no,0,Unstaffed shops in small villages
-9,Last-metre physical labour,no,0,Nothing yet
-12,Firm power in the wrong-shaped block,no,0,Nothing yet
+9,Last-metre physical labour,no,0,"Lockers, plugs, radio meters in other trades"
+12,Firm power in the wrong-shaped block,no,0,"Contracts, storage, statutes in other trades"
 14,Attention and full-price sales,no,0,Social distribution

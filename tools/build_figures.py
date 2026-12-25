@@ -296,7 +296,7 @@ def ex3(c, m):
         f.t(fx(a) + 20, mid + 8, f"{a:.0f}×" if a >= 10 else (f"{a:.1f}×" if a >= 1.1 else f"{a:.2f}×"), 23, col if ai else "ink", 700)
         f.t(R, mid + 7, per if ai else f"{fall:,.0f}×, {per}" if fall >= 10 else f"{fall:.1f}×, {per}", 19, "muted", a="end")
     f.foot("data/episodes.csv, data/ai_price.csv; 01 §2; 03 §2. AI: Epoch AI, 22 Sep 2026, 47% cheaper per quarter.",
-           "Past falls are completed and annualised (total fall to the power of 1/years). The AI figure is a current pace.")
+           "Past falls are completed and annualised (total fall to the power of 1/years). The AI figure is a current average pace.")
     f.save(f"03-speed-{m}.svg")
 
 
@@ -339,14 +339,14 @@ def ex5(c, m):
     bs = rows("blocker_classes.csv")
     rh = 40
     f = Fig(c, 250 + rh * len(bs) + 3 * 48 + 100, "Fourteen classes of blocker, and what removed each one elsewhere.")
-    y = f.head(5, "The screen", [f"None of the {len(bs)} kinds of blocker on record", "has been removed by AI"],
+    y = f.head(5, "The screen", ["AI has not yet removed the binding blocker", f"in any of the {len(bs)} classes on record"],
                "The costs and constraints that keep the next buyer or entrant out, and what removed them elsewhere")
     yy = y + 6
     f.t(L, yy + 16, "BLOCKER", 17, "muted", 700, ls=1.5)
     assert all(b["removed_by_ai"] == "0" for b in bs)
     f.t(600, yy + 16, "WHAT REMOVED IT ELSEWHERE", 17, "muted", 700, ls=1.5)
     yy += 26
-    for key, lab, col in (("yes", "Thinking work, which AI could do", "gold"), ("partly", "Partly thinking work", "blue"),
+    for key, lab, col in (("yes", "Thinking work, where AI could help", "gold"), ("partly", "Partly thinking work", "blue"),
                           ("no", "Physical, legal or market limits", "axis")):
         g = [b for b in bs if b["ai_can_do_the_work"] == key]
         f.rect(L, yy + 8, R - L, 34, "band", 4)

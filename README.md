@@ -9,8 +9,8 @@ Infrastructure booms overbuild. Sometimes the cheap capacity they leave behind f
 ## In brief
 
 1. **History supports the idea, with limits.** In 10 of the 13 booms studied in depth, at least one new business was founded on an input the boom had made cheap *(Exhibits 1 and 2)*. Most were small. When only the shares crash and a solvent owner keeps the assets, users gain nothing: US electricity prices rose after the 1929 crash.
-2. **AI has not followed the fibre route.** There has been no bust, so no AI capacity has been written down and sold cheap. What falls is the price of a fixed level of AI performance, about 13 times a year, and it falls for everyone at once *(Exhibit 3)*. Memory chips, transformers and electricians are getting more expensive.
-3. **Cheap AI rarely removes what holds a business back.** Of 61 business ideas tested, 35 pass *(Exhibit 4)*. Among the first 13 ideas, wherever a business already pays, something other than AI did the work, such as a new statute, 3D printing or an app-controlled lock. AI has not yet removed any blocker on record *(Exhibits 5 and 6)*.
+2. **AI has not followed the fibre route.** There has been no bust, so no AI capacity has been written down and sold cheap. What falls is the price of a fixed level of AI performance, by about 13 times a year on average, and it falls for everyone at once *(Exhibit 3)*. The pace is about 75 times a year for a level just reached and about 4.7 times two years later. Memory chips, transformers and electricians are getting more expensive.
+3. **Cheap AI rarely removes what holds a business back.** Of 61 business ideas tested, 35 pass *(Exhibit 4)*. Among the first 13 ideas, wherever a business already pays, something other than AI did the work, such as a new statute, 3D printing or an app-controlled lock. AI has not yet removed the blocker that keeps the next buyer or entrant out in any case on record *(Exhibits 5 and 6)*.
 4. **The forecasts can be proved wrong.** There are 160 drafts, of which 141 are live. Each live one has a probability, a date and a reference to be scored against *(Exhibits 7 and 8)*.
 
 ## 1. What past booms left behind
@@ -100,7 +100,7 @@ For each idea the project records the **blocker**: the cost or constraint that k
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/05-blockers-dark.svg">
-  <img src="figures/05-blockers-light.svg" width="100%" alt="Exhibit 5. Fourteen classes of blocker. AI has removed none of those on record. Statutes, app locks, 3D printing and social distribution removed some of them.">
+  <img src="figures/05-blockers-light.svg" width="100%" alt="Exhibit 5. Fourteen classes of blocker. AI has not removed the one that binds in any case on record. Statutes, app locks, 3D printing and social distribution removed some of them.">
 </picture>
 
 Blockers also come in stacks: remove one, and the next one often binds. Machine interpreting shows it. The price is no longer the problem. Quality on a business call now holds it back, and then whether the buyer will trust it.
@@ -129,9 +129,9 @@ Blockers also come in stacks: remove one, and the next one often binds. Machine 
 | Evidence items in the AI round found word for word on the cited page | 567 of 578 |
 | Items found to be invented | 0 of 578 (10 could not be re-read because the site blocks automated access; 1 stated the same fact in other words) |
 | Industry coding agreed by two AI models working blind, in the test round that passed (the fifth) | 28 of 29 cases |
-| Corrections to commonly repeated bubble stories | [20](01_Historic_and_Logic_Map.md#3-corrections-to-the-initial-synthesis) |
+| Corrections to the bubble stories this project started from | [20](01_Historic_and_Logic_Map.md#3-corrections-to-the-initial-synthesis) |
 
-AI models do most of the reading, searching and drafting: Claude supervises, Grok finds sources and attacks the ideas, and Gemini reads long documents and codes cases independently. Nothing a model returns counts as evidence until the cited page has been opened and the quoted sentence found on it. A person rules on the verdicts.
+AI models do most of the reading, searching and drafting: Claude supervises, Grok finds sources and attacks the ideas, and Gemini reads long documents and codes cases independently. What a model returns is a lead until the cited page has been opened and the quoted sentence found on it. Not every figure has been re-checked this way; the rest are relayed from a model's search. A person rules on the verdicts.
 
 ## Limits
 

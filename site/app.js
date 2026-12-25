@@ -79,7 +79,7 @@ function drawRace(eps, fib, ai) {
     h: '<b>US internet transit</b>, $ per Mbps-month<br>' + fib.map(r => `${r.year}: $${(+r.transit_usd_per_mbps_month).toLocaleString('en')}`).join('<br>') });
   const pace = +ai[0].times_cheaper_per_year;
   lines.push({ pts: [[0, 100], [1, 100 / pace]], c: '#E9B765', w: 6, big: 1, l: [`AI: ${pace}× in a year`, -16, 6], a: 'end',
-    h: `<b>AI at a fixed level of performance</b><br>About ${pace}× cheaper a year. This is a current pace; the other lines are completed falls.<br>Source: Epoch AI, 22 Sep 2026` });
+    h: `<b>AI at a fixed level of performance</b><br>About ${pace}× cheaper a year on average: about 75× for a level just reached, 4.7× two years later. This is a current pace; the other lines are completed falls.<br>Source: Epoch AI, 22 Sep 2026` });
   lines.forEach((l, i) => {
     const d = 'M' + l.pts.map(p => fx(p[0]).toFixed(1) + ' ' + fy(p[1]).toFixed(1)).join('L'), z = l.pts.at(-1);
     s += `<g class="ln" data-i="${i}"><path d="${d}" fill="none" stroke="${l.c}" stroke-width="${l.w}" stroke-linecap="round" stroke-linejoin="round"/>`
@@ -180,7 +180,7 @@ function drawIdeas(ch, live) {
 }
 
 function drawBlockers(bl) {
-  const groups = [['yes', 'Thinking work, which AI could do'], ['partly', 'Partly thinking work'], ['no', 'Physical, legal or market limits']];
+  const groups = [['yes', 'Thinking work, where AI could help'], ['partly', 'Partly thinking work'], ['no', 'Physical, legal or market limits']];
   $('#bt').innerHTML = '<thead><tr><th>Blocker</th><th>What removed it elsewhere</th></tr></thead><tbody>' + groups.map(([k, t]) => {
     const r = bl.filter(b => b.ai_can_do_the_work === k);
     return `<tr class="g"><td colspan="2">${t} (${r.length})</td></tr>` + r.map(b => `<tr><td>${esc(b.blocker)}</td><td>${esc(b.removed_elsewhere_by)}</td></tr>`).join('');
@@ -234,7 +234,7 @@ Promise.all(['episodes', 'fibre_streaming', 'ai_price', 'chains', 'blocker_class
     .map(([a, b]) => `<div><b>${a}</b><span>${b}</span></div>`).join('');
   $('#h-hist').textContent = `${founded} of ${deep.length} booms studied in depth founded a new business on the input they had made cheap`;
   $('#h-ideas').textContent = `${pass} of ${ch.length} business ideas pass the three tests`;
-  if (bl.every(b => b.removed_by_ai === '0')) $('#h-block').textContent = `None of the ${bl.length} kinds of blocker on record has been removed by AI`;
+  if (bl.every(b => b.removed_by_ai === '0')) $('#h-block').textContent = `AI has not yet removed the binding blocker in any of the ${bl.length} classes on record`;
   $('#h-fc').textContent = `${live.filter(f => f.p < f.r).length} of ${live.length} live draft forecasts sit below the reference`;
   $('#fsrc').innerHTML = `Left out: the ${fc.length - live.length} of ${fc.length} drafts that are dropped, proposed for dropping or due to be restated. The statements are shortened; the binding wording, sources and tests are in the <a href="${REPO}09_Forecast_Sheet.md">forecast sheet</a>.`;
   $('#res').textContent = `${fc.filter(f => f.resolves_by === '2028-12-31').length} of ${fc.length} drafts resolve`;
